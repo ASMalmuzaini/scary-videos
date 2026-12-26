@@ -57,6 +57,14 @@ def SFX(n):
         z=np.zeros(int(2.6*sr))
         for i in range(22): p=np.sin(2*np.pi*(1500+R.rand()*1500)*tt(.12))*np.exp(-tt(.12)*45);k=int((i/22)**.8*2.3*sr);z[k:k+len(p)]+=p*.16
         return z
+    if n=='riser': q=tt(1.6);return bp(no(1.6),300,4000)*(q/1.6)**3*.4
+    if n=='sting': q=tt(2.2);return sum(np.sin(2*np.pi*f*q+2*np.sin(2*np.pi*7*q)) for f in(622,659,880,932))*np.exp(-q*2)*.12+np.pad(np.sin(2*np.pi*42*tt(1.2))*np.exp(-tt(1.2)*3)*.8,(0,len(q)-int(1.2*sr)))
+    if n=='beat': q=tt(.9);z=np.sin(2*np.pi*46*q)*np.exp(-q*14);z[int(.22*sr):]+=np.sin(2*np.pi*42*q[:len(z)-int(.22*sr)])*np.exp(-q[:len(z)-int(.22*sr)]*15)*.7;return z*.9
+    if n=='lock': return np.concatenate([bp(no(.06),1200,5000)*.6,np.zeros(int(.09*sr)),(np.sin(2*np.pi*140*tt(.3))*np.exp(-tt(.3)*18)+np.pad(bp(no(.05),900,4000),(0,int(.25*sr))))*.8])
+    if n=='swoosh': q=tt(1.);return bp(no(1.),150,1400)*np.sin(np.pi*q)**2*.6
+    if n=='phone': return np.concatenate([np.sin(2*np.pi*425*tt(.5))*.18,np.zeros(int(.2*sr)),np.sin(2*np.pi*425*tt(.35))*.18])
+    if n=='brush': q=tt(1.5);return bp(no(1.5),2500,7000)*(.5+.5*np.sin(2*np.pi*5.5*q))*.2
+    if n=='tick': return np.concatenate([np.pad(bp(no(.02),2500,7000)*1.2,(0,int(.48*sr))) for _ in range(5)])*.5
     if n=='end': return np.concatenate([np.pad(pluck(m,.16),(0,0)) for m in(72,67)]+[pluck(60,.7)+bass(48,.7)])*.35
     return np.zeros(10)
 for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))
@@ -70,6 +78,12 @@ if ep.get('ambience')=='rain':
         if s_['set'] in('den','room','classroom'):
             t0=T[s_['line']][1]+s_.get('from',0)*(T[s_['line']][2]-T[s_['line']][1]);t1=T[s_['line']][1]+min(1,s_.get('to',1))*(T[s_['line']][2]-T[s_['line']][1]);g[int(t0*sr):int(t1*sr)]=.35
     n_=R.normal(0,1,N);fx+=(hp(n_,2200)*.035+bp(n_,300,1400)*.03)*np.convolve(g,np.ones(4000)/4000,'same')+bp(R.normal(0,1,N),90,320)*.05*(.6+.4*np.sin(2*np.pi*.11*np.arange(N)/sr))
+q_=np.arange(N)/sr
+if ep.get('ambience')=='hum': fx+=(np.sin(2*np.pi*100*q_)+.5*np.sin(2*np.pi*200*q_))*.012+lp(R.normal(0,1,N),220)*.10
+if ep.get('ambience')=='road': fx+=lp(R.normal(0,1,N),190)*.22*(.8+.2*np.sin(2*np.pi*.3*q_))+bp(R.normal(0,1,N),400,1200)*.02
+if ep.get('ambience')=='drip':
+    fx+=lp(R.normal(0,1,N),260)*.07
+    for t_ in np.arange(.8,TL['end']-1,1.9): p=tt(.12);add(fx,t_+R.rand()*.4,np.sin(2*np.pi*np.cumsum(900+3000*p)/sr)*np.exp(-p*40),.16)
 v,_=sf.read(D+'/vo0.wav');v=resample_poly(v,2,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v=hp(v,80);v/=np.abs(v).max();v=np.tanh(2*v)/np.tanh(2)*.8
 e=np.convolve(np.abs(v),np.ones(4800)/4800,'same');duck=1-.62*np.clip(e/.08,0,1)
 ir=R.normal(0,1,int(.7*sr))*np.exp(-tt(.7)*8);ir/=np.sqrt((ir**2).sum())

@@ -36,3 +36,5 @@ Set `cine: true` on the episode (or one shot). `example_cinematic.py` made episo
 - sound: `ambience: "rain"`; sfx zap clunk whisper steps lamps.
 - `python3 stills.py EP 0.7` prints one time per shot for `film.mjs EP still`.
 - Not every episode should be dark: use warm evenings, snow, neon or daylight too.
+
+- `example_horror.py` made episodes 06-08: sets mall, desert, bath (a real opening with a second actor as the reflection) and hallway; props cabin, carb, gauge, needle; faces void, grin, crysmile, none; anims still, lean, drive, phone, brush; `cctv: "CAM 1"`; ambience hum, road, drip; sfx riser sting beat lock swoosh phone brush tick.
