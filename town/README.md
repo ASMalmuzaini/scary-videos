@@ -12,7 +12,7 @@ Original blocky characters. Never copy Roblox avatars, logos, maps or sounds, ot
 ## episode.json
 `title, voice, speed, mood, cast, lines, shots, sfx`
 - voice: am_puck, am_michael, am_fenrir, af_heart, af_bella, bf_emma, bm_george. speed about 0.95-1.0.
-- mood: bouncy, sneaky, sweet, spooky, epic.
+- **No music**: the user asked for voice and sound effects only. Leave `music` out. (`mood` matters only with `music: true`.)
 - lines: `[id, text, pause, speed?]`, 10-12 lines, about 80-100 words, 28-40 s.
 - cast: name -> skin, shirt, pants, hair (short spiky bob long bun afro bald), hairColor, hat (tophat cap crown), stripe, tie, sash, badge, mustache, beard, glasses, dress, shadow, big.
 - shots: `line` (index), optional `from`/`to` (0-1 part of that line), `set` (street plaza room classroom sky void), `time` (day sunset night), `cam` {p,l,p2,l2,fov,shake,lin}, actors, props, hud; for room also wall, floor, rug, poster, window; classroom: board.

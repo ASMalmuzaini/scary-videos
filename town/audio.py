@@ -52,6 +52,7 @@ for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))
 cuts={round(T[s['line']][1]+s.get('from',0)*(T[s['line']][2]-T[s['line']][1]),2) for s in ep['shots']}
 for c in cuts:
     if c>.1: q=tt(.22);add(fx,c-.11,bp(no(.22),700,4500)*np.sin(np.pi*q/.22)**2,.07)
+if not ep.get('music'): mus[:]=0  # the user wants no music: voice and sound effects only
 v,_=sf.read(D+'/vo0.wav');v=resample_poly(v,2,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v=hp(v,80);v/=np.abs(v).max();v=np.tanh(2*v)/np.tanh(2)*.8
 e=np.convolve(np.abs(v),np.ones(4800)/4800,'same');duck=1-.62*np.clip(e/.08,0,1)
 ir=R.normal(0,1,int(.7*sr))*np.exp(-tt(.7)*8);ir/=np.sqrt((ir**2).sum())
