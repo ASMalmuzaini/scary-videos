@@ -1,0 +1,28 @@
+# Town engine: "I live in a town where..." 3D shorts
+
+Original blocky characters. Never copy Roblox avatars, logos, maps or sounds, other creators' stories, or real people and brands.
+
+## Make one
+1. Setup once per session: `cd town && npm i`; `pip install --break-system-packages kokoro-onnx soundfile scipy`; download `kokoro-v1.0.onnx` and `voices-v1.0.bin` from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ into `engine/`. Google Chrome and ffmpeg are needed.
+2. Write `episodes/NN-slug/episode.json`. The easiest way is a Python script with the helpers in `example_episodes.py` (A = actor, K = key, S = shot, C = camera); its three episodes are the reference.
+3. `cd engine && python3 vo.py NN-slug`. Check the printed word segments; `RATE?` marks a line whose captions may drift.
+4. `cd ../town && node film.mjs NN-slug still T1 T2 ...` writes /tmp/st_00.jpg and so on. Draw one per shot, look at them, fix cropped or hidden things.
+5. `./make.sh NN-slug` (about 3 minutes) writes `videos/NN-slug.mp4`. Look at frames of the result.
+
+## episode.json
+`title, voice, speed, mood, cast, lines, shots, sfx`
+- voice: am_puck, am_michael, am_fenrir, af_heart, af_bella, bf_emma, bm_george. speed about 0.95-1.0.
+- mood: bouncy, sneaky, sweet, spooky, epic.
+- lines: `[id, text, pause, speed?]`, 10-12 lines, about 80-100 words, 28-40 s.
+- cast: name -> skin, shirt, pants, hair (short spiky bob long bun afro bald), hairColor, hat (tophat cap crown), stripe, tie, sash, badge, mustache, beard, glasses, dress, shadow, big.
+- shots: `line` (index), optional `from`/`to` (0-1 part of that line), `set` (street plaza room classroom sky void), `time` (day sunset night), `cam` {p,l,p2,l2,fov,shake,lin}, actors, props, hud; for room also wall, floor, rug, poster, window; classroom: board.
+- actor: who, id, x, y, z, ry, anim, face, talk, s, look (overrides cast), keys [{t,x,y,z,rx,ry,rz,s,anim,face,vis,lin}].
+- anims: idle walk run dance wave cheer panic float talk point pointdown hold sad cry sit type lie sleep shadowlie jump sneeze knock crouch sneak shiver.
+- faces: flat happy smile laugh sad cry worry angry shock smug bored love sleep.
+- props: house tree sign label bed blanket desk laptop podium boots book bills jar plane door wall car heart bubble ball cone cyl, and `boxes` with list [x,y,z,w,h,d,color] to build anything else. Props take keys, bob, spin, shake.
+- hud: text, x, y (0-1), size, color, bg, rot, t0, t1.
+- sfx: [line, fraction, name]: up boing bonk clang ding pop coin heart sad sneak knock sneeze cheer gasp plane car thunder boom end.
+- Captions sit at 75% of the height; keep faces and signs above that. A two-person shot needs the camera about 5-7 units away.
+
+## Story recipe
+Rule in the first sentence ("I live in a town where..."). Two quick, funny examples of the rule. A character who is the exception, or a plan. A turn. A last line that lands (funny, sweet or eerie). Every episode needs its own rule, cast, colors, sets and ending: YouTube stops paying channels whose videos look made from one template.

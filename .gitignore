@@ -5,3 +5,6 @@ __pycache__/
 sc_*.mp4
 tmp_*.mp4
 *.jpg
+node_modules/
+part*.mp4
+l.txt

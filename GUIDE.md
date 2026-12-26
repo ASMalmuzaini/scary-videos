@@ -1,3 +1,8 @@
+# Two styles
+
+- **Town (default):** 3D comedy shorts, see `town/README.md`. Quick to make.
+- **Inked horror:** drawn by hand in code, described below. Unused stories are in `ideas/`.
+
 # Making an episode
 
 Vertical 1080x1920, 30 fps, about 45 s, English narration, original horror story with a twist, inked comic style (teal and ochre), word-by-word captions. Not graphic. Never reuse known characters or real people.

@@ -1,0 +1,60 @@
+"""python3 audio.py EP : music by mood + sfx from episode.json -> mix.wav"""
+import sys,json,numpy as np,soundfile as sf
+from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
+D=f'../episodes/{sys.argv[1]}'; ep=json.load(open(D+'/episode.json')); TL=json.load(open(D+'/tl.json')); T=TL['T']; T[0][1]=0
+sr=48000;N=int(TL['end']*sr);R=np.random.RandomState(len(ep['title']))
+bp=lambda x,a,b:sosfilt(butter(2,[a,b],'band',fs=sr,output='sos'),x); lp=lambda x,f:sosfilt(butter(2,f,'low',fs=sr,output='sos'),x); hp=lambda x,f:sosfilt(butter(2,f,'high',fs=sr,output='sos'),x)
+tt=lambda d:np.arange(int(d*sr))/sr; no=lambda d:R.normal(0,1,int(d*sr))
+def add(b,t,x,g=1.):
+    i=max(0,int(t*sr)); x=x[:max(0,N-i)]; b[i:i+len(x)]+=x*g
+hz=lambda m:440*2**((m-69)/12)
+def pluck(m,d=.5): q=tt(d);f=hz(m);return (np.sin(2*np.pi*f*q)+.45*np.sin(4*np.pi*f*q)*np.exp(-q*8)+.2*np.sin(6*np.pi*f*q)*np.exp(-q*14))*np.exp(-q*7)*np.minimum(1,q*400)
+def bass(m,d=.4): q=tt(d);f=hz(m);return np.tanh(1.6*np.sin(2*np.pi*f*q))*np.exp(-q*6)*np.minimum(1,q*300)
+def bell(m,d=1.4): q=tt(d);f=hz(m);return (np.sin(2*np.pi*f*q)+.3*np.sin(2*np.pi*f*2.76*q)*np.exp(-q*5))*np.exp(-q*3)
+kick=lambda:(lambda q:np.sin(2*np.pi*(48*q+5*(1-np.exp(-q*30))))*np.exp(-q*13))(tt(.3)); hat=lambda:hp(no(.05),7000)*np.exp(-tt(.05)*90); snap=lambda:bp(no(.12),1200,4500)*np.exp(-tt(.12)*45)
+# mood: bpm, root, chords (semitones), scale
+MO=dict(bouncy=(124,60,[(0,4,7),(5,9,12),(7,11,14),(0,4,7)],[0,2,4,7,9,12]),sneaky=(104,57,[(0,3,7),(5,8,12),(7,11,14),(0,3,7)],[0,3,5,7,8,12]),sweet=(88,62,[(0,4,7),(9,12,16),(5,9,12),(7,11,14)],[0,2,4,7,9,12]),spooky=(84,52,[(0,3,7),(1,5,8),(0,3,7),(-1,3,6)],[0,1,3,7,8,12]),epic=(112,55,[(0,3,7),(8,12,15),(3,7,10),(10,14,17)],[0,3,5,7,10,12]))
+bpm,root,ch,sc=MO[ep.get('mood','bouncy')]; b=60/bpm; mus=np.zeros(N); fx=np.zeros(N); t=0;k=0;soft=ep.get('mood') in('sweet','spooky')
+while t<TL['end']-.8:
+    c=ch[(k//4)%4]; beat=k%4
+    if soft:
+        for j in range(2): add(mus,t+j*b/2,pluck(root+12+c[(k+j*2)%3],.9),.16)
+        if beat==0: add(mus,t,bass(root-12+c[0],1.2),.22)
+        if R.rand()<.45: add(mus,t,bell(root+24+R.choice(sc)),.05)
+    else:
+        add(mus,t,bass(root-12+(c[0] if beat%2==0 else c[2]-12)),.26)
+        for n in c: add(mus,t+b/2,pluck(root+n+12,.3),.09)
+        if R.rand()<.7: add(mus,t+(b/2 if R.rand()<.4 else 0),pluck(root+24+R.choice(sc),.35),.09)
+        add(mus,t,kick(),.26 if beat%2==0 else 0); add(mus,t,snap(),.10 if beat%2 else 0); add(mus,t+b/2,hat(),.05)
+    t+=b;k+=1
+sw=lambda f0,f1,d,v=0:(lambda q:np.sin(2*np.pi*np.cumsum(f0*(f1/f0)**(q/d)*(1+v*np.sin(2*np.pi*7*q)))/sr)*np.sin(np.pi*np.minimum(1,q/d))**.5)(tt(d))
+def SFX(n):
+    if n=='up': return sw(300,1500,.8,.03)*.28
+    if n=='boing': q=tt(.5);return np.sin(2*np.pi*np.cumsum(180+160*np.exp(-q*5)*np.sin(2*np.pi*13*q))/sr)*np.exp(-q*6)*.5
+    if n=='bonk': q=tt(.35);return (np.sin(2*np.pi*210*q)+.6*np.sin(2*np.pi*520*q))*np.exp(-q*17)*.8+np.pad(lp(no(.1),1500)*.5,(0,len(q)-int(.1*sr)))
+    if n=='clang': q=tt(1.2);return sum(np.sin(2*np.pi*f*q)*np.exp(-q*a) for f,a in((310,5),(823,6),(1377,8),(2210,11)))*.22
+    if n=='ding': return bell(88,1.2)*.3
+    if n=='pop': q=tt(.09);return np.sin(2*np.pi*np.cumsum(420+5200*q)/sr)*np.exp(-q*30)*.55
+    if n=='coin': return np.concatenate([bell(83,.08),bell(88,.7)])*.3
+    if n=='heart': return sum(np.pad(bell(m,1.2),(int(i*.09*sr),int((3-i)*.09*sr))) for i,m in enumerate((72,76,79,84)))*.17
+    if n=='sad': return np.concatenate([(lambda q,f:lp(np.sign(np.sin(2*np.pi*f*q*(1+.004*np.sin(35*q)))),1100)*np.minimum(1,q*30)*np.minimum(1,(q[-1]-q)*18))(tt(d),f) for f,d in((233,.24),(220,.24),(208,.24),(196,.7))])*.17
+    if n=='sneak': return np.concatenate([np.pad(pluck(m,.2),(0,int(.03*sr))) for m in(57,60,56,59)])*.32
+    if n=='knock': k_=lambda:(lambda q:(np.sin(2*np.pi*170*q)+.5*np.sin(2*np.pi*390*q))*np.exp(-q*38))(tt(.17));return np.concatenate([k_(),k_(),k_()])*.7
+    if n=='sneeze': return np.concatenate([bp(no(.28),600,2500)*np.linspace(0,.35,int(.28*sr)),bp(no(.45),900,6000)*np.exp(-tt(.45)*8)])*.75
+    if n in('cheer','gasp'): d=1.6 if n=='cheer' else .7;q=tt(d);return bp(no(d),500,2600)*np.sin(np.pi*q/d)**.7*(1+.4*np.sin(2*np.pi*9*q))*.16
+    if n=='plane': q=tt(2.4);return lp(no(2.4),700)*np.sin(np.pi*q/2.4)*.5
+    if n=='car': q=tt(1.1);return lp(np.sign(np.sin(2*np.pi*np.cumsum(70+60*q)/sr)),500)*np.sin(np.pi*q/1.1)*.22
+    if n=='thunder': return lp(no(2),260)*np.exp(-tt(2)*2)*1.4
+    if n=='boom': q=tt(1.6);return np.sin(2*np.pi*(40*q+2*(1-np.exp(-q*12))))*np.exp(-q*2.4)*.9
+    if n=='end': return np.concatenate([np.pad(pluck(m,.16),(0,0)) for m in(72,67)]+[pluck(60,.7)+bass(48,.7)])*.35
+    return np.zeros(10)
+for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))
+cuts={round(T[s['line']][1]+s.get('from',0)*(T[s['line']][2]-T[s['line']][1]),2) for s in ep['shots']}
+for c in cuts:
+    if c>.1: q=tt(.22);add(fx,c-.11,bp(no(.22),700,4500)*np.sin(np.pi*q/.22)**2,.07)
+v,_=sf.read(D+'/vo0.wav');v=resample_poly(v,2,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v=hp(v,80);v/=np.abs(v).max();v=np.tanh(2*v)/np.tanh(2)*.8
+e=np.convolve(np.abs(v),np.ones(4800)/4800,'same');duck=1-.62*np.clip(e/.08,0,1)
+ir=R.normal(0,1,int(.7*sr))*np.exp(-tt(.7)*8);ir/=np.sqrt((ir**2).sum())
+m=mus*duck*.62+fx*(.45+.55*duck); o=v+m; w=fftconvolve(mus*.5+fx,ir)[:N]*.12*duck
+o=np.stack([o+w,o+np.roll(w,500)],1);o=np.tanh(o*1.1);o[-int(.25*sr):]*=np.linspace(1,0,int(.25*sr))[:,None];o/=np.abs(o).max()*1.06;sf.write(D+'/mix.wav',o,sr)
+rms=lambda x:round(20*np.log10(np.sqrt((x**2).mean())+1e-9),1);print('voice',rms(v),'music+fx',rms(m))
