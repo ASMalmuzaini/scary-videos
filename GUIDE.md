@@ -1,7 +1,7 @@
 # Two styles
 
 - **Town (default):** 3D comedy shorts, see `town/README.md`. Quick to make.
-- **Inked horror:** drawn by hand in code, described below. Unused stories are in `ideas/`.
+- **Inked comic horror:** use this for every horror story, see "Comic horror engine" below. The town style is for comedy, sweet and absurd stories.
 
 # Making an episode
 
@@ -19,3 +19,6 @@ Vertical 1080x1920, 30 fps, about 45 s, English narration, original horror story
 
 ## YouTube
 The user uploads to YouTube by hand. When sending an episode, also give a ready-to-paste title in the form `Title | Scary Story #shorts` and a short English description.
+
+## Comic horror engine (`comic/`) - the look the user prefers for horror
+The user rejected blocky 3D for horror stories and asked for the look of the first video (The Long Lady): inked comic drawing. For a horror episode: write `episode.json` (lines, voice, speed, ambience, sfx, no music) and run `engine/vo.py` and `town/audio.py` for narration and sound, then write `episodes/EP/comic_scenes.py` (one function per line id, dict F) using `comic/eng.py` and `comic/common.py`. Episodes 06-08 are the reference. Characters: face() kinds kid, teen, girl, guard, driver; ghoul(); mouths flat soft worry open smile grin; void eyes; tears. Stills: `python3 render.py EP still out.jpg T1 T2`. Film: `./make.sh EP` (about 90 s) writes `videos/EP-comic.mp4`.
