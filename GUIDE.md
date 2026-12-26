@@ -11,3 +11,6 @@ Vertical 1080x1920, 30 fps, about 45 s, English narration, original horror story
 5. `python3 render.py still a.jpg T1 T2 ...` draws test frames: look at them and fix problems. Captions sit at y=1510; keep mouths and key action above y=1400.
 6. `python3 render.py scene ID` for each scene (two at a time), join with ffmpeg concat `-c copy`, add mix.wav with `loudnorm=I=-14:TP=-1.2`, AAC 192k, faststart. Then re-encode to CRF 24 as `videos/NN-slug.mp4` (keep it under 50 MB).
 7. Check frames across the finished file, add a row to EPISODES.md, commit and push to main.
+
+## YouTube
+The user uploads to YouTube by hand. When sending an episode, also give a ready-to-paste title in the form `Title | Scary Story #shorts` and a short English description.
