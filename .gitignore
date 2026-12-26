@@ -1,0 +1,7 @@
+__pycache__/
+*.onnx
+*.bin
+*.wav
+sc_*.mp4
+tmp_*.mp4
+*.jpg
