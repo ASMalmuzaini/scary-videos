@@ -46,6 +46,17 @@ def SFX(n):
     if n=='car': q=tt(1.1);return lp(np.sign(np.sin(2*np.pi*np.cumsum(70+60*q)/sr)),500)*np.sin(np.pi*q/1.1)*.22
     if n=='thunder': return lp(no(2),260)*np.exp(-tt(2)*2)*1.4
     if n=='boom': q=tt(1.6);return np.sin(2*np.pi*(40*q+2*(1-np.exp(-q*12))))*np.exp(-q*2.4)*.9
+    if n=='zap': q=tt(.28);return (np.sign(np.sin(2*np.pi*120*q))*.5+no(.28)*.5)*(R.rand(len(q))>.4)*np.exp(-q*11)*.28
+    if n=='clunk': q=tt(.4);return (np.sin(2*np.pi*95*q)+.5*np.sin(2*np.pi*240*q))*np.exp(-q*16)*.8+np.pad(bp(no(.05),1500,5000)*.35,(0,len(q)-int(.05*sr)))
+    if n=='whisper': q=tt(1.8);return bp(no(1.8),1800,5200)*np.sin(np.pi*q/1.8)*(.4+.6*np.abs(np.sin(2*np.pi*3.1*q))**2)*.16
+    if n=='steps':
+        z=np.zeros(int(3.9*sr))
+        for i in range(16): p=lp(no(.09),900)*np.exp(-tt(.09)*45);k=int(i*.235*sr);z[k:k+len(p)]+=p*1.3
+        return z
+    if n=='lamps':
+        z=np.zeros(int(2.6*sr))
+        for i in range(22): p=np.sin(2*np.pi*(1500+R.rand()*1500)*tt(.12))*np.exp(-tt(.12)*45);k=int((i/22)**.8*2.3*sr);z[k:k+len(p)]+=p*.16
+        return z
     if n=='end': return np.concatenate([np.pad(pluck(m,.16),(0,0)) for m in(72,67)]+[pluck(60,.7)+bass(48,.7)])*.35
     return np.zeros(10)
 for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))
@@ -53,6 +64,12 @@ cuts={round(T[s['line']][1]+s.get('from',0)*(T[s['line']][2]-T[s['line']][1]),2)
 for c in cuts:
     if c>.1: q=tt(.22);add(fx,c-.11,bp(no(.22),700,4500)*np.sin(np.pi*q/.22)**2,.07)
 if not ep.get('music'): mus[:]=0  # the user wants no music: voice and sound effects only
+if ep.get('ambience')=='rain':
+    g=np.ones(N)
+    for s_ in ep['shots']:
+        if s_['set'] in('den','room','classroom'):
+            t0=T[s_['line']][1]+s_.get('from',0)*(T[s_['line']][2]-T[s_['line']][1]);t1=T[s_['line']][1]+min(1,s_.get('to',1))*(T[s_['line']][2]-T[s_['line']][1]);g[int(t0*sr):int(t1*sr)]=.35
+    n_=R.normal(0,1,N);fx+=(hp(n_,2200)*.035+bp(n_,300,1400)*.03)*np.convolve(g,np.ones(4000)/4000,'same')+bp(R.normal(0,1,N),90,320)*.05*(.6+.4*np.sin(2*np.pi*.11*np.arange(N)/sr))
 v,_=sf.read(D+'/vo0.wav');v=resample_poly(v,2,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v=hp(v,80);v/=np.abs(v).max();v=np.tanh(2*v)/np.tanh(2)*.8
 e=np.convolve(np.abs(v),np.ones(4800)/4800,'same');duck=1-.62*np.clip(e/.08,0,1)
 ir=R.normal(0,1,int(.7*sr))*np.exp(-tt(.7)*8);ir/=np.sqrt((ir**2).sum())

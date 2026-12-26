@@ -26,3 +26,13 @@ Original blocky characters. Never copy Roblox avatars, logos, maps or sounds, ot
 
 ## Story recipe
 Rule in the first sentence ("I live in a town where..."). Two quick, funny examples of the rule. A character who is the exception, or a plan. A turn. A last line that lands (funny, sweet or eerie). Every episode needs its own rule, cast, colors, sets and ending: YouTube stops paying channels whose videos look made from one template.
+
+## Cinematic look (the user asked for this look; prefer it)
+Set `cine: true` on the episode (or one shot). `example_cinematic.py` made episode 05 and is the reference. It adds filmic color, glow, fog, vignette and textures. Rendering takes about 6 minutes: run it in the foreground with a 600 s timeout, or in parts.
+- sets: `lane` (wet night street with detailed houses and lamps), `den` (dark wooden room); the others work too.
+- shot options: rain, mist (count), mistZ, mistColor, fogD, fogColor, amb, ambI, moon, exp, bloom, flash (0-1 time), fadeOut, lit (house windows), lamps:false, flicker (true or lamp index), lampWave {z0,z1,on} (lamps die or light up along the street), focusZ.
+- lights: [{x,y,z,color,i,d,decay,flicker,follow,keys:[{t,s}]}]. Near a face keep `i` between 4 and 9, or the skin burns out.
+- props: wraith, lantern, bulb, glow. Actors look toward +z; ry=3.14 turns them away.
+- sound: `ambience: "rain"`; sfx zap clunk whisper steps lamps.
+- `python3 stills.py EP 0.7` prints one time per shot for `film.mjs EP still`.
+- Not every episode should be dark: use warm evenings, snow, neon or daylight too.
