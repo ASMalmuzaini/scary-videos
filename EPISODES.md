@@ -5,9 +5,9 @@
 | 03 | In This Town, Your Shadow Goes to School | A lazy boy's shadow takes over his whole life, then needs a shadow | My shadow got straight A's. | on hold: town style, not to be uploaded unless the user asks |
 | 04 | In This Town, Every Word Costs $1 | He saves a year for three words, then sneezes | He saved one year for three words. | on hold: town style, not to be uploaded unless the user asks |
 | 05 | In This Town, You Never Leave the Light | The things in the dark hold broken lamps; they only want light | They were never hunting us. | YouTube DPU6TmYRDW0, public 2026-12-26 |
-| 06 | Never Count Seven | A mall guard must count six mannequins; the camera shows a seventh behind his chair | One, standing right behind my chair. | QUEUED for TikTok and YouTube: use videos/*-comic.mp4; the 3D version was rejected |
-| 07 | Never Stop on the Desert Road | The same barefoot man keeps appearing on the road, then he is in the back seat | Is he still outside the car? | QUEUED for TikTok and YouTube: use videos/*-comic.mp4; the 3D version was rejected |
-| 08 | My Reflection Is Late | Her reflection lags by five seconds, then it smiles first | It wasn't late anymore. | QUEUED for TikTok and YouTube: use videos/*-comic.mp4; the 3D version was rejected |
+| 06 | Never Count Seven | A mall guard must count six mannequins; the camera shows a seventh behind his chair | One, standing right behind my chair. | LINE A on TikTok (queued); the user uploads it to YouTube by hand, sent 2026-12-27; use videos/*-comic.mp4, the 3D version was rejected |
+| 07 | Never Stop on the Desert Road | The same barefoot man keeps appearing on the road, then he is in the back seat | Is he still outside the car? | LINE A, QUEUED for TikTok and YouTube: use videos/*-comic.mp4; the 3D version was rejected |
+| 08 | My Reflection Is Late | Her reflection lags by five seconds, then it smiles first | It wasn't late anymore. | LINE A, QUEUED for TikTok and YouTube: use videos/*-comic.mp4; the 3D version was rejected |
 | 09 | In This Town, Your Furniture Can Quit | Rude people lose their furniture; Uncle Frank kicks the fridge and even the floor leaves | The floor had already packed. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-28 01:00 Riyadh |
 | 10 | In This Town, the Mayor Is 9 Days Old | The youngest person is always mayor, until twins are born next door | He retired at ten days old. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-27 17:00 Riyadh |
 | 11 | In This Town, the Library Lends Memories | She fills a shelf of memory jars so her grandpa can say her name again | He's still using them. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-27 20:00 Riyadh |
@@ -15,3 +15,5 @@
 | 13 | In This Town, the Police Are Pigeons | Arrested by pigeons over one french fry; his lawyer is a cat | My lawyer was a cat. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-27 23:00 Riyadh |
 
 Since 2026-12-27 the user wants every video in the comic horror style of episode 01, one a day on TikTok (clip101) and YouTube. The daily run publishes QUEUED rows in order, then makes new comic horror episodes. Town episodes stay on hold unless the user asks.
+
+Two lines since 2026-12-27: LINE A = Claude publishes one a day on TikTok and YouTube. LINE B = a different new video a day that is sent to the user, who uploads it to YouTube by hand; Claude never publishes line B. Mark every new row LINE A or LINE B.
