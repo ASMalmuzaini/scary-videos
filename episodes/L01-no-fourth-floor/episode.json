@@ -1,0 +1,1031 @@
+{
+"title": "There Is No Fourth Floor",
+"voice": "am_michael",
+"speed": 0.86,
+"ambience": "rain",
+"lines": [
+[
+"ext",
+"The hotel where I work has three floors.",
+0.5
+],
+[
+"ring1",
+"Last winter, room four twelve started calling the front desk.",
+0.6
+],
+[
+"no4",
+"There is no fourth floor.",
+2.2
+],
+[
+"desk",
+"My name is Sam. I'm the night clerk. Eleven at night, to seven in the morning.",
+0.4
+],
+[
+"desk2",
+"It's quiet work. You hand out keys. You water the plant. And you try not to fall asleep.",
+0.7
+],
+[
+"coat",
+"On my first night, the old clerk was already gone. Thirty one years at that desk, and he didn't say goodbye.",
+0.4
+],
+[
+"note",
+"He just left his coat on the chair. And a note.",
+0.7
+],
+[
+"n1",
+"One. Never leave the desk between three and four.",
+0.7
+],
+[
+"n2",
+"Two. If the elevator opens, and nobody is inside, say good evening. Always be polite.",
+0.7
+],
+[
+"n3",
+"Three. If a room calls that we do not have, let it ring.",
+1.0
+],
+[
+"laugh",
+"I thought it was a joke. Something old clerks do to new ones.",
+0.6
+],
+[
+"weeks",
+"And for two weeks, nothing happened.",
+0.8
+],
+[
+"tue",
+"Then, on a Tuesday, at three oh seven in the morning, the phone rang.",
+1.2
+],
+[
+"sw1",
+"Every room has a little light on the switchboard. One oh one, to three twelve. Thirty six lights.",
+0.5
+],
+[
+"sw2",
+"That night, there was a thirty seventh.",
+0.8
+],
+[
+"sw3",
+"Somebody had written the number under it, in pencil. Four twelve.",
+0.9
+],
+[
+"let",
+"I let it ring. It rang nineteen times. Then it stopped. And the light went out. And there were thirty six again.",
+1.2
+],
+[
+"woman",
+"In the morning, a woman from three twelve came down to check out. She looked like she hadn't slept.",
+0.5
+],
+[
+"woman2",
+"The room is lovely. But please, speak to the people upstairs. They walk all night.",
+0.8,
+0.92,
+"af_sarah"
+],
+[
+"sorry",
+"I told her we were sorry. I did not tell her, that above three twelve, there is only the roof.",
+1.0
+],
+[
+"count",
+"That evening I stood in the street, and counted the windows. Three rows. I counted them twice.",
+0.9
+],
+[
+"tue2",
+"At three oh seven, it rang again.",
+0.9
+],
+[
+"pick",
+"And this time, I picked it up.",
+1.2
+],
+[
+"breath",
+"At first, just breathing. Like somebody who had been running. Then a man's voice, very quiet. He said:",
+0.4
+],
+[
+"dont",
+"Don't get in the elevator.",
+1.0,
+0.8
+],
+[
+"dead",
+"And the line went dead.",
+1.0
+],
+[
+"voice",
+"The worst part wasn't what he said. It was the voice. I knew it from somewhere.",
+1.2
+],
+[
+"ding",
+"Then, across the lobby, the elevator went, ding.",
+0.9
+],
+[
+"dial",
+"The needle above the doors goes from one, to three. It was pointing past the three.",
+0.9
+],
+[
+"open",
+"It came down. Slowly. The doors opened. And nobody was inside.",
+1.1
+],
+[
+"polite",
+"My mouth was dry. But I remembered the note. I said, good evening.",
+1.0
+],
+[
+"bags",
+"Good evening, sir. Any bags?",
+1.4,
+0.72,
+"bm_lewis"
+],
+[
+"bend",
+"He had to bend down, to fit through the doors.",
+0.6
+],
+[
+"uniform",
+"He wore an old red uniform, with brass buttons, and a little round hat. His arms came down past his knees.",
+0.6
+],
+[
+"wall",
+"I couldn't see his face. He kept it turned to the wall. As if he was being polite.",
+0.7
+],
+[
+"sixty",
+"We haven't had a bellhop since nineteen sixty one.",
+0.9
+],
+[
+"hang",
+"He walked across the lobby, without a sound. And he hung up a key.",
+0.8
+],
+[
+"climb",
+"Then he went back inside. The doors closed. And the needle climbed. One. Two. Three. And on.",
+1.0
+],
+[
+"key",
+"I looked at the key. It was still warm. The tag said, four twelve. And under the number, in pencil, was my name.",
+1.3
+],
+[
+"home",
+"I should have gone home. I had my coat on. I had my hand on the front door.",
+0.6
+],
+[
+"street",
+"But the street was gone. There was only the rain. And the sign, shining on nothing.",
+1.1
+],
+[
+"both",
+"Behind me, the phone rang. And the elevator opened. And I understood that I could only answer one of them.",
+0.9
+],
+[
+"gotin",
+"I got in.",
+1.3
+],
+[
+"panel",
+"There were four buttons. The fourth one was worn smooth. As if somebody had pressed it every night, for years.",
+0.6
+],
+[
+"press",
+"I didn't press it. I didn't have to.",
+1.4
+],
+[
+"hall",
+"The fourth floor had the same carpet. The same lamps. The same doors. But there was no sound at all. Not even my own feet.",
+0.7
+],
+[
+"doors",
+"I passed four oh one. Four oh two. Four oh three. And behind every door, very softly, a phone was ringing.",
+0.9
+],
+[
+"end",
+"At the end of the hall, he was waiting. He was holding the last door open for me. Still facing the wall.",
+0.8
+],
+[
+"what",
+"I said, what's inside?",
+0.7
+],
+[
+"shift",
+"Your shift, sir.",
+1.0,
+0.7,
+"bm_lewis"
+],
+[
+"turn",
+"And then, he turned around.",
+1.0
+],
+[
+"teeth",
+"He had no eyes. He only had a smile. All the way across. And every tooth in it was a key.",
+1.3
+],
+[
+"run",
+"I ran. Into four twelve. Because it was the only door that was open.",
+0.5
+],
+[
+"slam",
+"I slammed it. I locked it. And I leaned on it, until the handle stopped moving.",
+1.1
+],
+[
+"around",
+"Then I turned around, to see what kind of room it was.",
+1.0
+],
+[
+"lobby",
+"It was the lobby.",
+1.5
+],
+[
+"same",
+"My desk. My lamp. My coffee, still warm. The same clock, with the same time. Three oh seven.",
+0.8
+],
+[
+"nodoor",
+"But there was no front door. And where the elevator should have been, there was only wall.",
+0.8
+],
+[
+"book",
+"On the desk, there was a guest book. It was full of names. Night clerks. All of them had checked in. Nobody had checked out.",
+0.7
+],
+[
+"names",
+"The last name was the old clerk's. And under it, with the ink still wet, was mine.",
+1.2
+],
+[
+"one",
+"That's when I saw the switchboard. It had only one light. And it said, front desk.",
+0.9
+],
+[
+"warn",
+"And I thought, if I can call down there. If he picks up. I can warn him.",
+0.7
+],
+[
+"nineteen",
+"I called. It rang nineteen times. Nobody answered. The clock never moved. So I called again.",
+0.7
+],
+[
+"click",
+"And this time, somebody picked up. Somebody young. And a little bit bored.",
+0.8
+],
+[
+"split",
+"I was out of breath. I could hardly speak. I said:",
+0.4
+],
+[
+"dont2",
+"Don't get in the elevator.",
+1.0,
+0.8
+],
+[
+"split2",
+"And I heard him stop breathing. Because he knew my voice, from somewhere.",
+0.9
+],
+[
+"dead2",
+"Then the line went dead.",
+1.3
+],
+[
+"every",
+"I have called him every night since. Sometimes he laughs. Sometimes he hangs up. But he always gets in.",
+1.0
+],
+[
+"you",
+"So if you ever work a quiet desk, in an old hotel. And a room calls, that you do not have. Please. Let it ring.",
+1.6
+],
+[
+"last",
+"Because it isn't me calling anymore.",
+3.2,
+0.8
+]
+],
+"shots": [
+{
+"line": 0,
+"set": "out"
+},
+{
+"line": 1,
+"set": "room"
+},
+{
+"line": 2,
+"set": "out"
+},
+{
+"line": 3,
+"set": "room"
+},
+{
+"line": 4,
+"set": "room"
+},
+{
+"line": 5,
+"set": "room"
+},
+{
+"line": 6,
+"set": "room"
+},
+{
+"line": 7,
+"set": "room"
+},
+{
+"line": 8,
+"set": "room"
+},
+{
+"line": 9,
+"set": "room"
+},
+{
+"line": 10,
+"set": "room"
+},
+{
+"line": 11,
+"set": "room"
+},
+{
+"line": 12,
+"set": "room"
+},
+{
+"line": 13,
+"set": "room"
+},
+{
+"line": 14,
+"set": "room"
+},
+{
+"line": 15,
+"set": "room"
+},
+{
+"line": 16,
+"set": "room"
+},
+{
+"line": 17,
+"set": "room"
+},
+{
+"line": 18,
+"set": "room"
+},
+{
+"line": 19,
+"set": "room"
+},
+{
+"line": 20,
+"set": "out"
+},
+{
+"line": 21,
+"set": "room"
+},
+{
+"line": 22,
+"set": "room"
+},
+{
+"line": 23,
+"set": "room"
+},
+{
+"line": 24,
+"set": "room"
+},
+{
+"line": 25,
+"set": "room"
+},
+{
+"line": 26,
+"set": "room"
+},
+{
+"line": 27,
+"set": "room"
+},
+{
+"line": 28,
+"set": "room"
+},
+{
+"line": 29,
+"set": "room"
+},
+{
+"line": 30,
+"set": "room"
+},
+{
+"line": 31,
+"set": "room"
+},
+{
+"line": 32,
+"set": "room"
+},
+{
+"line": 33,
+"set": "room"
+},
+{
+"line": 34,
+"set": "room"
+},
+{
+"line": 35,
+"set": "room"
+},
+{
+"line": 36,
+"set": "room"
+},
+{
+"line": 37,
+"set": "room"
+},
+{
+"line": 38,
+"set": "room"
+},
+{
+"line": 39,
+"set": "room"
+},
+{
+"line": 40,
+"set": "out"
+},
+{
+"line": 41,
+"set": "room"
+},
+{
+"line": 42,
+"set": "room"
+},
+{
+"line": 43,
+"set": "room"
+},
+{
+"line": 44,
+"set": "room"
+},
+{
+"line": 45,
+"set": "silent"
+},
+{
+"line": 46,
+"set": "silent"
+},
+{
+"line": 47,
+"set": "silent"
+},
+{
+"line": 48,
+"set": "silent"
+},
+{
+"line": 49,
+"set": "silent"
+},
+{
+"line": 50,
+"set": "silent"
+},
+{
+"line": 51,
+"set": "silent"
+},
+{
+"line": 52,
+"set": "silent"
+},
+{
+"line": 53,
+"set": "room"
+},
+{
+"line": 54,
+"set": "room"
+},
+{
+"line": 55,
+"set": "silent"
+},
+{
+"line": 56,
+"set": "silent"
+},
+{
+"line": 57,
+"set": "silent"
+},
+{
+"line": 58,
+"set": "silent"
+},
+{
+"line": 59,
+"set": "silent"
+},
+{
+"line": 60,
+"set": "silent"
+},
+{
+"line": 61,
+"set": "silent"
+},
+{
+"line": 62,
+"set": "room"
+},
+{
+"line": 63,
+"set": "room"
+},
+{
+"line": 64,
+"set": "room"
+},
+{
+"line": 65,
+"set": "room"
+},
+{
+"line": 66,
+"set": "room"
+},
+{
+"line": 67,
+"set": "room"
+},
+{
+"line": 68,
+"set": "room"
+},
+{
+"line": 69,
+"set": "room"
+},
+{
+"line": 70,
+"set": "room"
+}
+],
+"sfx": [
+[
+0,
+0.0,
+"thunder"
+],
+[
+1,
+0.4723076923076924,
+"ring"
+],
+[
+1,
+0.8569230769230769,
+"ring"
+],
+[
+2,
+0.4279875437913585,
+"boom"
+],
+[
+11,
+0.05795421616922643,
+"tick"
+],
+[
+12,
+0.047566196289836674,
+"tick"
+],
+[
+12,
+0.5454257174567939,
+"ring"
+],
+[
+12,
+0.8149674964325351,
+"ring"
+],
+[
+14,
+0.056996295240809576,
+"ringfar"
+],
+[
+15,
+0.08490405841399204,
+"ringfar"
+],
+[
+16,
+0.010371292263015976,
+"ring"
+],
+[
+16,
+0.21779713752333552,
+"ringfar"
+],
+[
+16,
+0.5272764986517325,
+"clunk"
+],
+[
+17,
+0.013970382788488403,
+"steps"
+],
+[
+21,
+0.3248815826135454,
+"ring"
+],
+[
+21,
+0.6870994706046294,
+"ring"
+],
+[
+22,
+0.2813841201716749,
+"clunk"
+],
+[
+23,
+0.025474461851993382,
+"whisper"
+],
+[
+23,
+0.30569354222392053,
+"whisper"
+],
+[
+25,
+0.032938076416337274,
+"clunk"
+],
+[
+25,
+0.23056653491436088,
+"phone"
+],
+[
+27,
+0.6031849912740006,
+"ding"
+],
+[
+28,
+0.028157116711248736,
+"swoosh"
+],
+[
+29,
+0.3434476693051874,
+"swoosh"
+],
+[
+29,
+0.5046907065376705,
+"clunk"
+],
+[
+31,
+0.0,
+"boom"
+],
+[
+32,
+0.025503698036215303,
+"riser"
+],
+[
+36,
+0.7270336605890578,
+"clunk"
+],
+[
+37,
+0.22771268466632472,
+"swoosh"
+],
+[
+37,
+0.7955934793683137,
+"ding"
+],
+[
+38,
+0.7594522179219999,
+"boom"
+],
+[
+39,
+0.015850372483753376,
+"steps"
+],
+[
+40,
+0.013586956521739158,
+"thunder"
+],
+[
+41,
+0.11346175258879924,
+"ring"
+],
+[
+41,
+0.32568756263222504,
+"ding"
+],
+[
+42,
+0.06589785831960407,
+"ringfar"
+],
+[
+42,
+0.3953871499176244,
+"clunk"
+],
+[
+44,
+0.28721082496725797,
+"boom"
+],
+[
+44,
+0.549105194238319,
+"ding"
+],
+[
+46,
+0.0,
+"ringfar"
+],
+[
+46,
+0.16536861197055389,
+"ringfar"
+],
+[
+46,
+0.33073722394110777,
+"ringfar"
+],
+[
+46,
+0.4961058359116617,
+"ringfar"
+],
+[
+46,
+0.6614744478822155,
+"ringfar"
+],
+[
+46,
+0.8268430598527694,
+"ringfar"
+],
+[
+49,
+0.0,
+"boom"
+],
+[
+50,
+0.029788501638367347,
+"riser"
+],
+[
+50,
+0.44921060470657737,
+"boom"
+],
+[
+51,
+0.2719209610418729,
+"riser"
+],
+[
+51,
+0.7230268328281101,
+"sting"
+],
+[
+52,
+0.0,
+"steps"
+],
+[
+52,
+0.03253619651862702,
+"beat"
+],
+[
+52,
+0.2277533756303891,
+"beat"
+],
+[
+52,
+0.42297055474215123,
+"beat"
+],
+[
+53,
+0.019954062589722918,
+"boom"
+],
+[
+53,
+0.18317542348550228,
+"lock"
+],
+[
+53,
+0.4328165374677027,
+"knock"
+],
+[
+55,
+0.13842746400885847,
+"boom"
+],
+[
+59,
+0.5084882780921568,
+"brush"
+],
+[
+60,
+0.014430014430014416,
+"ringfar"
+],
+[
+62,
+0.07333170373991674,
+"phone"
+],
+[
+62,
+0.24443901246638913,
+"phone"
+],
+[
+62,
+0.569176240527985,
+"tick"
+],
+[
+63,
+0.20097165991902746,
+"clunk"
+],
+[
+64,
+0.025094102885821746,
+"whisper"
+],
+[
+67,
+0.027502750275027323,
+"clunk"
+],
+[
+67,
+0.22002200220021859,
+"phone"
+],
+[
+68,
+0.7724022346368674,
+"clunk"
+],
+[
+69,
+0.5907002389266673,
+"beat"
+],
+[
+69,
+0.8058261349016717,
+"ring"
+],
+[
+70,
+0.03520506953001243,
+"ringfar"
+],
+[
+70,
+0.2092941383559156,
+"riser"
+],
+[
+70,
+0.5648653406090411,
+"sting"
+],
+[
+70,
+0.5173384967435243,
+"boom"
+]
+],
+"quietcuts": 1
+}

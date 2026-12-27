@@ -1,5 +1,6 @@
 """python3 audio.py EP : music by mood + sfx from episode.json -> mix.wav"""
 import sys,json,numpy as np,soundfile as sf
+from scipy.ndimage import uniform_filter1d as uf
 from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
 D=f'../episodes/{sys.argv[1]}'; ep=json.load(open(D+'/episode.json')); TL=json.load(open(D+'/tl.json')); T=TL['T']; T[0][1]=0
 sr=48000;N=int(TL['end']*sr);R=np.random.RandomState(len(ep['title']))
@@ -102,15 +103,15 @@ def SFX(n):
     return np.zeros(10)
 for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))
 cuts={round(T[s['line']][1]+s.get('from',0)*(T[s['line']][2]-T[s['line']][1]),2) for s in ep['shots']}
-for c in cuts:
+for c in ([] if ep.get('quietcuts') else cuts):
     if c>.1: q=tt(.22);add(fx,c-.11,bp(no(.22),700,4500)*np.sin(np.pi*q/.22)**2,.07)
 if not ep.get('music'): mus[:]=0  # the user wants no music: voice and sound effects only
 if ep.get('ambience')=='rain':
     g=np.ones(N)
     for s_ in ep['shots']:
-        if s_['set'] in('den','room','classroom'):
-            t0=T[s_['line']][1]+s_.get('from',0)*(T[s_['line']][2]-T[s_['line']][1]);t1=T[s_['line']][1]+min(1,s_.get('to',1))*(T[s_['line']][2]-T[s_['line']][1]);g[int(t0*sr):int(t1*sr)]=.35
-    n_=R.normal(0,1,N);fx+=(hp(n_,2200)*.035+bp(n_,300,1400)*.03)*np.convolve(g,np.ones(4000)/4000,'same')+bp(R.normal(0,1,N),90,320)*.05*(.6+.4*np.sin(2*np.pi*.11*np.arange(N)/sr))
+        if s_['set'] in('den','room','classroom','silent'):
+            t0=T[s_['line']][1]+s_.get('from',0)*(T[s_['line']][2]-T[s_['line']][1]);t1=T[s_['line']][1]+min(1,s_.get('to',1))*(T[s_['line']][2]-T[s_['line']][1]);g[int(t0*sr):int(t1*sr)]=.02 if s_['set']=='silent' else .35
+    n_=R.normal(0,1,N);fx+=(hp(n_,2200)*.035+bp(n_,300,1400)*.03)*uf(g,4000)+bp(R.normal(0,1,N),90,320)*.05*(.6+.4*np.sin(2*np.pi*.11*np.arange(N)/sr))
 q_=np.arange(N)/sr
 if ep.get('ambience')=='hum': fx+=(np.sin(2*np.pi*100*q_)+.5*np.sin(2*np.pi*200*q_))*.012+lp(R.normal(0,1,N),220)*.10
 if ep.get('ambience')=='road': fx+=lp(R.normal(0,1,N),190)*.22*(.8+.2*np.sin(2*np.pi*.3*q_))+bp(R.normal(0,1,N),400,1200)*.02
@@ -118,7 +119,7 @@ if ep.get('ambience')=='drip':
     fx+=lp(R.normal(0,1,N),260)*.07
     for t_ in np.arange(.8,TL['end']-1,1.9): p=tt(.12);add(fx,t_+R.rand()*.4,np.sin(2*np.pi*np.cumsum(900+3000*p)/sr)*np.exp(-p*40),.16)
 v,_=sf.read(D+'/vo0.wav');v=resample_poly(v,2,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v=hp(v,80);v/=np.abs(v).max();v=np.tanh(2*v)/np.tanh(2)*.8
-e=np.convolve(np.abs(v),np.ones(4800)/4800,'same');duck=1-.62*np.clip(e/.08,0,1)
+e=uf(np.abs(v),4800);duck=1-.62*np.clip(e/.08,0,1)
 ir=R.normal(0,1,int(.7*sr))*np.exp(-tt(.7)*8);ir/=np.sqrt((ir**2).sum())
 m=mus*duck*.62+fx*(.45+.55*duck); o=v+m; w=fftconvolve(mus*.5+fx,ir)[:N]*.12*duck
 o=np.stack([o+w,o+np.roll(w,500)],1);o=np.tanh(o*1.1);o[-int(.25*sr):]*=np.linspace(1,0,int(.25*sr))[:,None];o/=np.abs(o).max()*1.06;sf.write(D+'/mix.wav',o,sr)

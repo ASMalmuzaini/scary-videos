@@ -9,8 +9,8 @@ else: import story
 k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin'); sr=24000
 out=[np.zeros(int(.25*sr))];t=.25;T=[];caps=[]
 for i,q in enumerate(story.L):
-    s,x,p=q[:3]; sp=q[3] if len(q)>3 else story.SPEED
-    a,_=k.create(x,voice=story.VOICE,speed=sp,lang='en-us'); j=np.where(np.abs(a)>.012)[0]; a=a[max(0,j[0]-400):j[-1]+1600]; d=len(a)/sr
+    s,x,p=q[:3]; sp=q[3] if len(q)>3 and q[3] else story.SPEED; vc=q[4] if len(q)>4 else story.VOICE
+    a,_=k.create(x,voice=vc,speed=sp,lang='en-us'); j=np.where(np.abs(a)>.012)[0]; a=a[max(0,j[0]-400):j[-1]+1600]; d=len(a)/sr
     w=x.split(); W=np.array([len(re.sub(r'\W','',z))+1.6 for z in w]); cum=np.concatenate([[0],np.cumsum(W)])/W.sum()
     env=np.convolve(np.abs(a),np.ones(480)/480,'same'); m=env<.010; gaps=[];st=None
     for n in range(0,len(m),60):
