@@ -19,3 +19,5 @@ Since 2026-12-27 the user wants every video in the comic horror style of episode
 Two lines since 2026-12-27: LINE A = Claude publishes one a day on TikTok and YouTube. LINE B = a different new video a day that is sent to the user, who uploads it to YouTube and TikTok by hand; Claude never publishes line B. Mark every new row LINE A or LINE B.
 
 The user's YouTube channel is for scary videos only (their rule, 2026-12-27). Never upload, publish or suggest a town or comedy episode for it.
+
+The channel is named Ink and Teeth (@InkAndTeeth) since 2026-12-27. Its picture and banner are in channel/.
