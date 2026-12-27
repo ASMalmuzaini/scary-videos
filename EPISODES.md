@@ -13,6 +13,7 @@
 | 11 | In This Town, the Library Lends Memories | She fills a shelf of memory jars so her grandpa can say her name again | He's still using them. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-27 20:00 Riyadh |
 | 12 | In This Town, the Phone Plays Tomorrow | The phone booth plays the sound of tomorrow; she hears the sea, a thousand miles from the coast | Under the water, the phone was ringing. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-28 03:00 Riyadh |
 | 13 | In This Town, the Police Are Pigeons | Arrested by pigeons over one french fry; his lawyer is a cat | My lawyer was a cat. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-27 23:00 Riyadh |
+| L01 | There Is No Fourth Floor (long, 7:23) | A night clerk in a three-floor hotel gets calls from room 412; a bellhop with keys for teeth takes him up, and he becomes the voice on the phone | Room 412 doesn't exist. | LONG: sent to the user 2026-12-27, the user uploads it to YouTube |
 
 Since 2026-12-27 the user wants every video in the comic horror style of episode 01, one a day on TikTok (clip101) and YouTube. The daily run publishes QUEUED rows in order, then makes new comic horror episodes. Town episodes stay on hold unless the user asks.
 
@@ -21,3 +22,5 @@ Two lines since 2026-12-27: LINE A = Claude publishes one a day on TikTok and Yo
 The user's YouTube channel is for scary videos only (their rule, 2026-12-27). Never upload, publish or suggest a town or comedy episode for it.
 
 The channel is named Ink and Teeth (@InkAndTeeth) since 2026-12-27. Its picture and banner are in channel/.
+
+Long videos: one a week, see long/README.md. The user uploads them by hand. Rows marked LONG are never published by a run.
