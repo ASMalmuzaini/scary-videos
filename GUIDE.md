@@ -1,7 +1,7 @@
 # Two styles
 
-- **Town (default):** 3D comedy shorts, see `town/README.md`. Quick to make.
-- **Inked comic horror:** use this for every horror story, see "Comic horror engine" below. The town style is for comedy, sweet and absurd stories.
+- **Inked comic horror (default since 2026-12-27, the user wants all videos like this):** use this for every horror story, see "Comic horror engine" below.
+- **Town:** 3D comedy shorts, see `town/README.md`. Only when the user asks.
 
 # Making an episode
 
