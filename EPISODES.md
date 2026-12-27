@@ -24,3 +24,10 @@ The user's YouTube channel is for scary videos only (their rule, 2026-12-27). Ne
 The channel is named Ink and Teeth (@InkAndTeeth) since 2026-12-27. Its picture and banner are in channel/.
 
 Long videos: one a week, see long/README.md. The user uploads them by hand. Rows marked LONG are never published by a run.
+
+## Clips (LINE C)
+Since 2026-12-28 the user uploads three videos a day in all: Claude's line A, their line B story, and one vertical clip from a long video, which leads viewers to it. Clips are made with `long/clip.py`; the user uploads them to YouTube and TikTok; Claude never publishes them.
+
+| Clip | From | File | Lines used | Status |
+|---|---|---|---|---|
+| L01-1 | There Is No Fourth Floor | videos/L01-clip1.mp4 | ext ring1 no4 n3 sw2 sw3 pick breath dont | ready, sent to the user 2026-12-27 for upload on 2026-12-28 |
