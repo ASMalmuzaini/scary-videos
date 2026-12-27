@@ -38,3 +38,10 @@ Set `cine: true` on the episode (or one shot). `example_cinematic.py` made episo
 - Not every episode should be dark: use warm evenings, snow, neon or daylight too.
 
 - `example_horror.py` made episodes 06-08: sets mall, desert, bath (a real opening with a second actor as the reflection) and hallway; props cabin, carb, gauge, needle; faces void, grin, crysmile, none; anims still, lean, drive, phone, brush; `cctv: "CAM 1"`; ambience hum, road, drip; sfx riser sting beat lock swoosh phone brush tick.
+
+## Daylight cinematic, objects with faces, animals (episodes 09-13, `example_mixed.py`)
+- `cine: true` with `time: "day"` or `"sunset"` on the shot gives bright cinematic light (`example_mixed.py` sets `day` by default). Without `time` a cinematic shot is night. Extra shot options: `amb`, `ambI`, `sunC`, `moon` (sun strength), `fogD`, `bg`, `vig`, `bloom`, `tall` (taller room walls).
+- Any prop can have a face: `f: {face, x, y, z, s, rx}`; change it with `face` in keys, `talk: 1` moves the mouth. `wad` makes a prop waddle as if it walks.
+- New props: chair couch fridge table flamp suitcase (furniture with shoes), pigeon (hat, wig, flap, peck, still), cat (tie, hat, f), vacuum, mem (glowing jar), booth, handset, water, fish, ship, slippers, bike, crib, broccoli, sandwich, croissant, feather, beam. New sets: library, flood, court. New character options: hat `police`, `pacifier`, `shades`, hair `none`.
+- New sounds: waves gull horn ring ringfar coo meow gavel flutter waah patter splat fall cork vac bubbles bikebell.
+- Rendering takes about 9 minutes an episode, too close to the 10-minute command limit: run the batch in the background (`setsid nohup`) and wait in steps; progress is in /tmp/prog.txt.

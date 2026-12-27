@@ -65,6 +65,39 @@ def SFX(n):
     if n=='phone': return np.concatenate([np.sin(2*np.pi*425*tt(.5))*.18,np.zeros(int(.2*sr)),np.sin(2*np.pi*425*tt(.35))*.18])
     if n=='brush': q=tt(1.5);return bp(no(1.5),2500,7000)*(.5+.5*np.sin(2*np.pi*5.5*q))*.2
     if n=='tick': return np.concatenate([np.pad(bp(no(.02),2500,7000)*1.2,(0,int(.48*sr))) for _ in range(5)])*.5
+    if n=='waves': q=tt(4.);return (lp(no(4.),900)*.5+bp(no(4.),900,4000)*.12)*np.sin(np.pi*q/4)*(.55+.45*np.sin(2*np.pi*.55*q-1))*.7
+    if n=='gull':
+        z=np.zeros(int(1.3*sr))
+        for i in range(3): d=.3;q=tt(d);p=np.cumsum(1500-1500*np.abs(q/d-.3)+60*np.sin(2*np.pi*28*q));w=(np.sin(2*np.pi*p/sr)+.4*np.sin(4*np.pi*p/sr))*np.sin(np.pi*q/d);k=int(i*.38*sr);z[k:k+len(w)]+=w*.14
+        return z
+    if n=='horn': q=tt(1.9);return lp(sum(np.sign(np.sin(2*np.pi*f*q)) for f in(87,110)),620)*np.minimum(1,q*6)*np.minimum(1,(1.9-q)*3)*.16
+    if n in('ring','ringfar'):
+        q=tt(1.);o_=(np.sin(2*np.pi*1180*q)+.7*np.sin(2*np.pi*1490*q)+.3*np.sin(2*np.pi*2950*q))*(np.sin(2*np.pi*22*q)>-.2)*np.minimum(1,q*60)*np.minimum(1,(1-q)*6)
+        return lp(o_,520)*1.5 if n=='ringfar' else o_*.17
+    if n=='coo': 
+        a_=[];
+        for f,d in((330,.16),(420,.34),(340,.22)): q=tt(d);a_+=[np.sin(2*np.pi*f*q+1.4*np.sin(2*np.pi*24*q))*np.sin(np.pi*q/d)*.3,np.zeros(int(.03*sr))]
+        return np.concatenate(a_)
+    if n=='meow': d=.65;q=tt(d);f=520+420*np.sin(np.pi*(q/d)**.7);p=2*np.pi*np.cumsum(f)/sr;return bp(sum(np.sin(p*h)/h for h in range(1,7)),600,3200)*np.sin(np.pi*q/d)**.6*.42
+    if n=='gavel': k_=lambda:(np.sin(2*np.pi*260*tt(.2))+.6*np.sin(2*np.pi*610*tt(.2)))*np.exp(-tt(.2)*32)*.8;return np.concatenate([k_(),k_()])
+    if n=='flutter': q=tt(1.3);return bp(no(1.3),500,3000)*np.abs(np.sin(2*np.pi*13*q))**2*np.sin(np.pi*q/1.3)**.6*.45
+    if n=='waah':
+        z=[]
+        for i in range(2): d=.6;q=tt(d);f=430+130*np.sin(np.pi*q/d)+14*np.sin(2*np.pi*9*q);p=2*np.pi*np.cumsum(f)/sr;z+=[bp(sum(np.sin(p*h)/h for h in range(1,9)),700,3400)*np.sin(np.pi*q/d)**.5*.36,np.zeros(int(.12*sr))]
+        return np.concatenate(z)
+    if n=='patter':
+        z=np.zeros(int(2.2*sr))
+        for i in range(17): p=(np.sin(2*np.pi*(300+90*(i%3))*tt(.06)))*np.exp(-tt(.06)*70);k=int((i*.122+.02*R.rand())*sr);z[k:k+len(p)]+=p*.45
+        return z
+    if n=='splat': q=tt(.5);return lp(no(.5),900)*np.exp(-q*11)*1.2+np.sin(2*np.pi*np.cumsum(300*np.exp(-q*8)+60)/sr)*np.exp(-q*10)*.4
+    if n=='fall': return sw(1300,240,1.3,.02)*.26
+    if n=='cork': q=tt(.12);return np.concatenate([np.sin(2*np.pi*np.cumsum(500+6000*q)/sr)*np.exp(-q*26)*.5,np.pad(bell(84,1.2),(0,0))*.16])
+    if n=='vac': q=tt(1.4);return lp(np.sign(np.sin(2*np.pi*np.cumsum(130+60*np.minimum(1,q*3))/sr)),900)*np.sin(np.pi*q/1.4)**.5*.10+bp(no(1.4),900,3000)*np.sin(np.pi*q/1.4)*.12
+    if n=='bubbles':
+        z=np.zeros(int(2.2*sr))
+        for i in range(14): q=tt(.1);p=np.sin(2*np.pi*np.cumsum(350+R.rand()*400+2600*q)/sr)*np.exp(-q*32);k=int(R.rand()*2.*sr);z[k:k+len(p)]+=p*.2
+        return z
+    if n=='bikebell': return np.concatenate([bell(93,.16),bell(93,.7)])*.3
     if n=='end': return np.concatenate([np.pad(pluck(m,.16),(0,0)) for m in(72,67)]+[pluck(60,.7)+bass(48,.7)])*.35
     return np.zeros(10)
 for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))
