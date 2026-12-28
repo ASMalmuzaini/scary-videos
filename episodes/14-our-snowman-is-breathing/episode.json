@@ -1,0 +1,15 @@
+{"title":"Our Snowman Is Breathing","voice":"am_michael","speed":0.9,"cine":true,"ambience":"wind",
+"lines":[
+["breath","Our snowman is breathing.",0.45,0.84],
+["nobody","Nobody built it. It was just there, when I woke up.",0.3],
+["boots","And it was wearing my dad's boots.",0.45],
+["warm","I touched its face. It was warm.",0.4],
+["eye","Then the snow cracked. And an eye looked at me.",0.5],
+["run","It whispered: run. He isn't finished.",0.5,0.84],
+["others","That's when I saw the street. One, in front of every house.",0.4],
+["pat","And behind me, something was packing snow. Pat. Pat. Pat.",0.45],
+["turn","I turned around.",1.7],
+["sister","This morning, my sister looked out the window, and laughed.",0.35],
+["two","Now, we have two.",1.9,0.8]],
+"shots":[{"line":0,"set":"yard"},{"line":1,"set":"yard"},{"line":2,"set":"yard"},{"line":3,"set":"yard"},{"line":4,"set":"yard"},{"line":5,"set":"yard"},{"line":6,"set":"yard"},{"line":7,"set":"yard"},{"line":8,"set":"yard"},{"line":9,"set":"room"},{"line":10,"set":"yard"}],
+"sfx":[[0,0.0,"breath"],[0,0.55,"breath"],[1,0.55,"breath"],[2,0.45,"clunk"],[3,0.1,"crunch"],[3,0.6,"breath"],[4,0.22,"crack"],[4,0.62,"boom"],[5,0.0,"whisper"],[5,0.55,"beat"],[6,0.45,"breath"],[6,0.6,"breath"],[6,0.75,"breath"],[6,0.62,"crack"],[9,0.6,"riser"],[7,0.12,"crunch"],[7,0.58,"pat"],[7,0.69,"pat"],[7,0.8,"pat"],[7,0.5,"riser"],[8,0.32,"sting"],[8,0.32,"boom"],[8,0.45,"crack"],[10,0.1,"breath"],[10,0.5,"crack"],[10,0.54,"sting"]]}

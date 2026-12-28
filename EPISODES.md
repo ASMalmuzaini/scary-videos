@@ -13,6 +13,7 @@
 | 11 | In This Town, the Library Lends Memories | She fills a shelf of memory jars so her grandpa can say her name again | He's still using them. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-27 20:00 Riyadh |
 | 12 | In This Town, the Phone Plays Tomorrow | The phone booth plays the sound of tomorrow; she hears the sea, a thousand miles from the coast | Under the water, the phone was ringing. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-28 03:00 Riyadh |
 | 13 | In This Town, the Police Are Pigeons | Arrested by pigeons over one french fry; his lawyer is a cat | My lawyer was a cat. | not uploaded: free Windsor limit (1 a day) was used on 12-26; sent to the user 2026-12-27 for manual upload, suggested 12-27 23:00 Riyadh |
+| 14 | Our Snowman Is Breathing | A snowman nobody built is warm and wears dad's boots; the thing that packs people into snow is behind him, and in the morning there are two | Nobody built it. And it's breathing. | LINE B: sent to the user 2026-12-28, the user uploads it to YouTube and TikTok; use videos/14-our-snowman-is-breathing-comic.mp4 |
 | L01 | There Is No Fourth Floor (long, 7:23) | A night clerk in a three-floor hotel gets calls from room 412; a bellhop with keys for teeth takes him up, and he becomes the voice on the phone | Room 412 doesn't exist. | LONG: on YouTube since 2026-12-27 20:00 Riyadh, https://youtu.be/1jmr2Zh8yfQ |
 
 Since 2026-12-27 the user wants every video in the comic horror style of episode 01, one a day on TikTok (clip101) and YouTube. The daily run publishes QUEUED rows in order, then makes new comic horror episodes. Town episodes stay on hold unless the user asks.
@@ -30,4 +31,4 @@ Since 2026-12-28 the user uploads three videos a day in all: Claude's line A, th
 
 | Clip | From | File | Lines used | Status |
 |---|---|---|---|---|
-| L01-1 | There Is No Fourth Floor | videos/L01-clip1.mp4 | ext ring1 no4 n3 sw2 sw3 pick breath dont | ready, sent to the user 2026-12-27 for upload on 2026-12-28 |
+| L01-1 | There Is No Fourth Floor | videos/L01-clip1.mp4 | ext ring1 no4 n3 sw2 sw3 pick breath dont | made 2026-12-27; sent to the user 2026-12-28, the user uploads it to YouTube and TikTok |

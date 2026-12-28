@@ -99,6 +99,10 @@ def SFX(n):
         for i in range(14): q=tt(.1);p=np.sin(2*np.pi*np.cumsum(350+R.rand()*400+2600*q)/sr)*np.exp(-q*32);k=int(R.rand()*2.*sr);z[k:k+len(p)]+=p*.2
         return z
     if n=='bikebell': return np.concatenate([bell(93,.16),bell(93,.7)])*.3
+    if n=='breath': q=tt(1.5);return (bp(no(1.5),500,1800)*np.sin(np.pi*np.clip(q/.6,0,1))*.12+lp(no(1.5),900)*np.sin(np.pi*np.clip((q-.6)/.9,0,1))**.8*.55)
+    if n=='crunch': return np.concatenate([bp(no(.16),900,4200)*np.exp(-tt(.16)*14)*(R.rand(int(.16*sr))>.35),np.zeros(int(.22*sr)),bp(no(.2),700,3600)*np.exp(-tt(.2)*13)*(R.rand(int(.2*sr))>.35)])*.8
+    if n=='crack': q=tt(.5);return bp(no(.5),1500,7000)*(np.exp(-q*40)+.7*np.exp(-np.abs(q-.13)*60)+.5*np.exp(-np.abs(q-.24)*50))*.7
+    if n=='pat': q=tt(.3);return lp(no(.3),420)*np.exp(-q*22)*3+bp(no(.3),800,3000)*np.exp(-q*30)*.35
     if n=='end': return np.concatenate([np.pad(pluck(m,.16),(0,0)) for m in(72,67)]+[pluck(60,.7)+bass(48,.7)])*.35
     return np.zeros(10)
 for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))
@@ -114,6 +118,7 @@ if ep.get('ambience')=='rain':
     n_=R.normal(0,1,N);fx+=(hp(n_,2200)*.035+bp(n_,300,1400)*.03)*uf(g,4000)+bp(R.normal(0,1,N),90,320)*.05*(.6+.4*np.sin(2*np.pi*.11*np.arange(N)/sr))
 q_=np.arange(N)/sr
 if ep.get('ambience')=='hum': fx+=(np.sin(2*np.pi*100*q_)+.5*np.sin(2*np.pi*200*q_))*.012+lp(R.normal(0,1,N),220)*.10
+if ep.get('ambience')=='wind': w_=.55+.3*np.sin(2*np.pi*.13*q_)+.15*np.sin(2*np.pi*.31*q_+1); fx+=bp(R.normal(0,1,N),180,620)*.09*w_+bp(R.normal(0,1,N),700,1100)*.035*w_**2
 if ep.get('ambience')=='road': fx+=lp(R.normal(0,1,N),190)*.22*(.8+.2*np.sin(2*np.pi*.3*q_))+bp(R.normal(0,1,N),400,1200)*.02
 if ep.get('ambience')=='drip':
     fx+=lp(R.normal(0,1,N),260)*.07
