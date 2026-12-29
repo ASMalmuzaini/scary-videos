@@ -1,6 +1,6 @@
 """Vertical clip from a finished long video.
 python3 clip.py EP OUT.mp4 "TOP LINE 1|TOP LINE 2" "LONG TITLE" id1 id2 ...   (ids = line ids in tl.json, kept in the given order;
-id:w fits the whole width, for shots with big text; id:NNN crops from x=NNN instead of the middle, 420)
+id:w fits the whole width, for shots with big text; id:XxW fits a part W wide that starts at X; id:NNN crops from x=NNN instead of the middle, 420)
 Neighbouring ids are joined without a cut. Needs videos/EP.mp4 (or SRC=/path)."""
 import sys,json,os,subprocess
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
@@ -27,7 +27,7 @@ c.set_operator(C.OPERATOR_CLEAR); c.rectangle(0,Y0,PW,1080); c.fill(); sf.write_
 f=[];n=len(seg); inp=[]
 for i,(a,b,_,m) in enumerate(seg):
     inp+=['-ss',f'{a:.3f}','-t',f'{b-a:.3f}','-i',SRC]; d=b-a
-    g='scale=1080:-2,pad=1080:1080:0:(oh-ih)/2:0x05090c' if m=='w' else f'crop=1080:1080:{m or 420}:0'; f.append(f'[{i}:v]{g},setsar=1,setpts=PTS-STARTPTS,fps=30[v{i}]'); f.append(f'[{i}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st={d-.05:.3f}:d=0.05[a{i}]')
+    g='scale=1080:-2,pad=1080:1080:0:(oh-ih)/2:0x05090c' if m=='w' else f"crop={m.split('x')[1]}:1080:{m.split('x')[0]}:0,scale=1080:-2,pad=1080:1080:0:(oh-ih)/2:0x05090c" if 'x' in m else f'crop=1080:1080:{m or 420}:0'; f.append(f'[{i}:v]{g},setsar=1,setpts=PTS-STARTPTS,fps=30[v{i}]'); f.append(f'[{i}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st={d-.05:.3f}:d=0.05[a{i}]')
 f.append(''.join(f'[v{i}][a{i}]' for i in range(n))+f'concat=n={n}:v=1:a=1[v][a]'); f.append(f'[v]pad={PW}:{PH}:0:{Y0}:black[p];[p][{n}:v]overlay=0:0,format=yuv420p[o]'); f.append('[a]loudnorm=I=-14:TP=-1.2[ao]')
 subprocess.run(['ffmpeg','-nostdin','-v','error','-y',*inp,'-i','/tmp/clip_frame.png','-filter_complex',';'.join(f),'-map','[o]','-map','[ao]','-c:v','libx264','-crf','22','-preset','veryfast','-ar','48000','-c:a','aac','-b:a','160k','-movflags','+faststart',OUT],check=True)
 print(round(sum(b-a for a,b,*_ in seg),1),'s',os.path.getsize(OUT)//10**6,'MB')

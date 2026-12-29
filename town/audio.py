@@ -103,6 +103,10 @@ def SFX(n):
     if n=='crunch': return np.concatenate([bp(no(.16),900,4200)*np.exp(-tt(.16)*14)*(R.rand(int(.16*sr))>.35),np.zeros(int(.22*sr)),bp(no(.2),700,3600)*np.exp(-tt(.2)*13)*(R.rand(int(.2*sr))>.35)])*.8
     if n=='crack': q=tt(.5);return bp(no(.5),1500,7000)*(np.exp(-q*40)+.7*np.exp(-np.abs(q-.13)*60)+.5*np.exp(-np.abs(q-.24)*50))*.7
     if n=='pat': q=tt(.3);return lp(no(.3),420)*np.exp(-q*22)*3+bp(no(.3),800,3000)*np.exp(-q*30)*.35
+    if n=='water': q=tt(1.6);return hp(no(1.6),2600)*(.6+.4*np.abs(np.sin(2*np.pi*9*q)))*np.sin(np.pi*q/1.6)**.4*.13+lp(no(1.6),700)*np.sin(np.pi*q/1.6)*.12
+    if n=='drop': q=tt(.16);return np.sin(2*np.pi*np.cumsum(700+3200*q)/sr)*np.exp(-q*30)*.45
+    if n=='scratch': q=tt(1.7);return bp(no(1.7),700,3600)*np.abs(np.sin(2*np.pi*2.6*q))**1.5*np.sin(np.pi*q/1.7)**.4*.30
+    if n=='creak': q=tt(1.3);return bp(np.sign(np.sin(2*np.pi*np.cumsum(38+26*np.sin(np.pi*q/1.3))/sr)),300,1800)*np.sin(np.pi*q/1.3)*.35
     if n=='end': return np.concatenate([np.pad(pluck(m,.16),(0,0)) for m in(72,67)]+[pluck(60,.7)+bass(48,.7)])*.35
     return np.zeros(10)
 for l,f,n in ep.get('sfx',[]): add(fx,T[l][1]+f*(T[l][2]-T[l][1]),SFX(n))

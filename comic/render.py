@@ -45,7 +45,7 @@ def frame(i,n0,n1):
     # quick ink-black dip on cuts
     k=min(1,.35+(t-st)/.10) if st>0 else 1
     rem=TL['end']-t
-    if s is T[-1] and rem<.45: k=0
+    if s is T[-1] and rem<.45 and not globals().get('LOOP'): k=0  # LOOP=1 in comic_scenes.py: no black at the end
     if k<1: a=cv2.convertScaleAbs(a,alpha=k)
     b=cv2.cvtColor(a,cv2.COLOR_RGB2BGRA); sf=C.ImageSurface.create_for_data(memoryview(b).cast('B') if 0 else bytearray(b.tobytes()),C.FORMAT_RGB24,W,H); c=C.Context(sf); caption(c,t); sf.flush()
     return cv2.cvtColor(np.frombuffer(sf.get_data(),np.uint8).reshape(H,W,4),cv2.COLOR_BGRA2RGB)
