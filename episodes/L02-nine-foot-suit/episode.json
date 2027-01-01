@@ -1,0 +1,1217 @@
+{
+ "title": "The Nine-Foot Suit",
+ "voice": "am_fenrir",
+ "speed": 0.87,
+ "ambience": "wind",
+ "quietcuts": 1,
+ "gate": 1,
+ "lines": [
+  [
+   "hook",
+   "This suit was made for a man nine feet tall.",
+   0.8
+  ],
+  [
+   "fits",
+   "It fits me perfectly.",
+   1.6
+  ],
+  [
+   "street",
+   "There's a tailor's shop, at the end of Needle Street. One window. One lamp. And a little bell above the door.",
+   0.6
+  ],
+  [
+   "name",
+   "The name on the glass is Tobias Wren. That's the name I answer to.",
+   0.7
+  ],
+  [
+   "work",
+   "Weddings in the spring. School coats in the autumn. And in the winter, funerals.",
+   0.7
+  ],
+  [
+   "crewe",
+   "The shop used to belong to old Mister Crewe. He taught me everything. How to cut silk without waking it. How to thread a needle in the dark.",
+   0.6
+  ],
+  [
+   "rule",
+   "And he had one rule. He made me say it every morning, like a prayer.",
+   0.5
+  ],
+  [
+   "rule2",
+   "A tailor never writes down his own measure.",
+   1.2,
+   0.8
+  ],
+  [
+   "why",
+   "I asked him why. He said: because somebody might read it.",
+   1.1
+  ],
+  [
+   "died",
+   "Mister Crewe died last winter. He left me the shop, the good scissors, and one drawer that was always locked.",
+   0.8
+  ],
+  [
+   "under",
+   "The first letter came on a Monday. No stamp. No name. Somebody had pushed it under the door, in the night.",
+   0.7
+  ],
+  [
+   "order",
+   "One black suit, it said. Wool. Three buttons. And then, the measurements.",
+   0.6
+  ],
+  [
+   "nine",
+   "Height. Nine feet, one inch.",
+   1.1,
+   0.8
+  ],
+  [
+   "arms",
+   "Arms. Fifty eight inches. Neck. Eleven.",
+   1.0,
+   0.8
+  ],
+  [
+   "coins",
+   "I thought it was for a circus. Or a joke. But there was money in the envelope. Old black coins, that smelled of wet earth.",
+   0.7
+  ],
+  [
+   "sew",
+   "So I made it. It took me six nights. I had to stand on a ladder, to sew the collar.",
+   0.7
+  ],
+  [
+   "window",
+   "On Sunday I hung it in the window. The sleeves touched the floor.",
+   0.8
+  ],
+  [
+   "gone",
+   "In the morning, it was gone. The door was still locked. And there was another letter.",
+   0.8
+  ],
+  [
+   "big1",
+   "Thank you. It is a little too big.",
+   1.3,
+   0.72,
+   "bm_lewis"
+  ],
+  [
+   "eight",
+   "Height. Eight feet, four inches.",
+   0.8,
+   0.8
+  ],
+  [
+   "nell",
+   "My wife, Nell, read it over my shoulder. And she laughed.",
+   0.4
+  ],
+  [
+   "nell2",
+   "Well, nobody shrinks, Toby.",
+   1.0,
+   0.9,
+   "af_sarah"
+  ],
+  [
+   "shrinks",
+   "But he did. Every Monday, a new letter. Every Monday, a little smaller. Seven foot nine. Seven foot two. Six foot eight.",
+   0.7
+  ],
+  [
+   "same",
+   "And at the bottom, always the same words. It is a little too big.",
+   0.9
+  ],
+  [
+   "pride",
+   "I'll be honest. It hurt my pride. I'm a good tailor. My suits fit.",
+   0.9
+  ],
+  [
+   "snow",
+   "Then, one Monday, it snowed. And there were footprints outside my door.",
+   0.7
+  ],
+  [
+   "prints",
+   "They were bare. They were very long, and very narrow. And every step was a little shorter than the one before.",
+   0.9
+  ],
+  [
+   "around",
+   "They didn't go back to the street. They went around the house. And they stopped, under the window where we sleep.",
+   1.3
+  ],
+  [
+   "wait",
+   "So the next Sunday, I didn't go to bed. I put out the lamp. I sat down on the floor, behind the door. And I waited.",
+   0.9
+  ],
+  [
+   "bell",
+   "A little after two, the bell moved. It didn't ring. It only moved.",
+   1.0
+  ],
+  [
+   "fingers",
+   "And something came in, under the door. Fingers. Long, white ones. They were holding a letter.",
+   0.9
+  ],
+  [
+   "walk",
+   "They put it down. But they didn't leave. They began to walk along the floor. One span. Two spans. Three. The way you measure cloth.",
+   0.9
+  ],
+  [
+   "shoe",
+   "They stopped at my shoe.",
+   1.4
+  ],
+  [
+   "lay",
+   "One finger lay down, next to my foot. From the heel, to the toe. Then they slid back out, into the snow.",
+   1.1
+  ],
+  [
+   "letter5",
+   "I read the letter with a match. It was the same order. But there was a new line.",
+   0.5
+  ],
+  [
+   "size",
+   "Shoes. Size nine.",
+   0.9,
+   0.8
+  ],
+  [
+   "mine",
+   "I wear a size nine.",
+   1.5,
+   0.8
+  ],
+  [
+   "drawer",
+   "I took the good scissors, and I broke open Mister Crewe's drawer.",
+   0.6
+  ],
+  [
+   "forty",
+   "It was full of letters. Forty years of them. The same black ink. The same words. And on the top, a note, for me.",
+   0.8
+  ],
+  [
+   "note1",
+   "Tobias. He does not want a suit. He wants to fit.",
+   0.9,
+   0.82,
+   "bm_george"
+  ],
+  [
+   "note2",
+   "So make it too big. Every time. Never, ever, let it fit.",
+   1.3,
+   0.82,
+   "bm_george"
+  ],
+  [
+   "table",
+   "I looked at the suit on my table. The last one. I had been so careful with it.",
+   0.9
+  ],
+  [
+   "tryon",
+   "I don't know why I put it on. I told myself, it was only to check the sleeves.",
+   1.0
+  ],
+  [
+   "mirror",
+   "It fit me perfectly.",
+   1.6,
+   0.8
+  ],
+  [
+   "closer",
+   "He was never shrinking. He was getting closer. Every Monday, one step closer, to me.",
+   0.9
+  ],
+  [
+   "sewed",
+   "I never wrote down my own measure. I didn't have to. I had been sewing it for him, for weeks.",
+   1.2
+  ],
+  [
+   "curtain",
+   "And then, in the mirror, I saw the fitting room. The curtain was closed. I never close the curtain.",
+   1.0
+  ],
+  [
+   "feet",
+   "There were two bare feet under it.",
+   1.2
+  ],
+  [
+   "ready",
+   "Is it ready?",
+   1.3,
+   0.7,
+   "bm_lewis"
+  ],
+  [
+   "lie",
+   "I could hardly speak. I said, no. I'm sorry. It's still too big.",
+   0.9
+  ],
+  [
+   "right",
+   "No. The suit is right.",
+   0.9,
+   0.7,
+   "bm_lewis"
+  ],
+  [
+   "iam",
+   "I am a little too big.",
+   1.4,
+   0.68,
+   "bm_lewis"
+  ],
+  [
+   "open",
+   "And the curtain opened.",
+   1.0
+  ],
+  [
+   "folded",
+   "He had folded himself. Nine feet of him. Folded, and folded, and pinned, until he was the size of a man.",
+   1.0
+  ],
+  [
+   "face",
+   "He had no face. He only had chalk marks, where a face should go.",
+   1.2
+  ],
+  [
+   "tape",
+   "He took the tape from around my neck. Very gently. And he said:",
+   0.4
+  ],
+  [
+   "still",
+   "Hold still.",
+   1.4,
+   0.64,
+   "bm_lewis"
+  ],
+  [
+   "run",
+   "I ran to the door. But it was locked. I had locked it myself.",
+   0.7
+  ],
+  [
+   "scissors",
+   "So I turned around, with the good scissors, and I cut the only thing that I could reach.",
+   0.7
+  ],
+  [
+   "thread",
+   "I cut the thread, that held him together.",
+   1.2
+  ],
+  [
+   "undone",
+   "And he came undone. All of him. At once.",
+   1.0
+  ],
+  [
+   "fill",
+   "His back was against the ceiling. His knees were against the walls. And his hands were still coming, out of his sleeves.",
+   0.9
+  ],
+  [
+   "lamp",
+   "Then, the lamp went out.",
+   2.2
+  ],
+  [
+   "found",
+   "Nell found me in the morning, on the floor of the shop. The door was open. There was snow on the boards.",
+   0.7
+  ],
+  [
+   "cold",
+   "Toby. You're so cold.",
+   0.9,
+   0.86,
+   "af_sarah"
+  ],
+  [
+   "after",
+   "That was January. There have been no more letters. It's spring now. It's weddings.",
+   0.8
+  ],
+  [
+   "well",
+   "People are very kind. They say that I look well. They say that I stand up straighter than I used to.",
+   0.9
+  ],
+  [
+   "song",
+   "Only Nell looks at me, sometimes, a little too long. Last week she asked me, what song did we dance to, at our wedding?",
+   0.8
+  ],
+  [
+   "inthere",
+   "And I smiled. And I looked for it. I was sure that it was in there, somewhere.",
+   1.4
+  ],
+  [
+   "form",
+   "There's an old dress form at the back of the shop. It isn't for sale. It's just my height. And it has very sad shoulders.",
+   0.8
+  ],
+  [
+   "needle",
+   "And at night, when the street is quiet, I can hear it. Trying to thread a needle, in the dark.",
+   1.7
+  ],
+  [
+   "never",
+   "You see, he was a good tailor. His suits were never too big.",
+   1.0
+  ],
+  [
+   "iwas",
+   "I was.",
+   1.8,
+   0.7,
+   "bm_lewis"
+  ],
+  [
+   "again",
+   "This suit was made for a man nine feet tall.",
+   0.9,
+   0.74,
+   "bm_lewis"
+  ],
+  [
+   "again2",
+   "It only took a little folding.",
+   1.6,
+   0.74,
+   "bm_lewis"
+  ],
+  [
+   "wear",
+   "But it's starting to go, at the seams. So may I ask you something? It's only for the letter.",
+   1.0,
+   0.76,
+   "bm_lewis"
+  ],
+  [
+   "last",
+   "How tall are you?",
+   3.6,
+   0.68,
+   "bm_lewis"
+  ]
+ ],
+ "sfx": [
+  [
+   0,
+   0,
+   "scratch"
+  ],
+  [
+   2,
+   0.7387075202139949,
+   "ding"
+  ],
+  [
+   5,
+   0.5100296453378916,
+   "crunch"
+  ],
+  [
+   7,
+   0,
+   "boom"
+  ],
+  [
+   9,
+   0.7908447351534847,
+   "lock"
+  ],
+  [
+   10,
+   0.6055179760319569,
+   "brush"
+  ],
+  [
+   11,
+   0.0,
+   "scratch"
+  ],
+  [
+   12,
+   0.11277190277744242,
+   "boom"
+  ],
+  [
+   14,
+   0.4190127774522917,
+   "coin"
+  ],
+  [
+   15,
+   0.057239961233206044,
+   "crunch"
+  ],
+  [
+   15,
+   0.6052662597899271,
+   "creak"
+  ],
+  [
+   16,
+   0.14160212971926722,
+   "swoosh"
+  ],
+  [
+   17,
+   0.22472281614389694,
+   "swoosh"
+  ],
+  [
+   17,
+   0.46807150572001993,
+   "lock"
+  ],
+  [
+   19,
+   0.15228159613186878,
+   "clunk"
+  ],
+  [
+   22,
+   0.4846247147776555,
+   "clunk"
+  ],
+  [
+   22,
+   0.639655548997831,
+   "clunk"
+  ],
+  [
+   22,
+   0.7565421060213878,
+   "clunk"
+  ],
+  [
+   23,
+   0.10369376248544289,
+   "scratch"
+  ],
+  [
+   25,
+   0.5279352737538596,
+   "boom"
+  ],
+  [
+   26,
+   0.1881758009001921,
+   "crunch"
+  ],
+  [
+   26,
+   0.6238231400582549,
+   "crunch"
+  ],
+  [
+   27,
+   0.29373651202140266,
+   "crunch"
+  ],
+  [
+   27,
+   0.47914872491109406,
+   "boom"
+  ],
+  [
+   28,
+   0.3675597470277728,
+   "clunk"
+  ],
+  [
+   28,
+   0.7865607293032648,
+   "tick"
+  ],
+  [
+   29,
+   0.29697557133987257,
+   "creak"
+  ],
+  [
+   29,
+   0.8,
+   "breath"
+  ],
+  [
+   30,
+   0.031893529796214334,
+   "brush"
+  ],
+  [
+   30,
+   0.3314835719802786,
+   "riser"
+  ],
+  [
+   31,
+   0.34434964393154066,
+   "pat"
+  ],
+  [
+   31,
+   0.5016996107891306,
+   "pat"
+  ],
+  [
+   31,
+   0.5591124632459167,
+   "pat"
+  ],
+  [
+   31,
+   0.6633325968353266,
+   "pat"
+  ],
+  [
+   32,
+   0.0,
+   "boom"
+  ],
+  [
+   32,
+   0.55,
+   "beat"
+  ],
+  [
+   33,
+   0.08567879994587425,
+   "brush"
+  ],
+  [
+   33,
+   0.5986787419535693,
+   "swoosh"
+  ],
+  [
+   34,
+   0.25028161566932955,
+   "brush"
+  ],
+  [
+   35,
+   0.18173004891376313,
+   "clunk"
+  ],
+  [
+   36,
+   0.1,
+   "boom"
+  ],
+  [
+   37,
+   0.40236154612756425,
+   "crack"
+  ],
+  [
+   37,
+   0.7064617739179978,
+   "clunk"
+  ],
+  [
+   38,
+   0,
+   "flutter"
+  ],
+  [
+   40,
+   0.43758801076203196,
+   "beat"
+  ],
+  [
+   42,
+   0.16788965023522037,
+   "swoosh"
+  ],
+  [
+   43,
+   0,
+   "boom"
+  ],
+  [
+   44,
+   0.5672664261004073,
+   "clunk"
+  ],
+  [
+   45,
+   0.5405144534001938,
+   "scratch"
+  ],
+  [
+   46,
+   0.43660440479508683,
+   "creak"
+  ],
+  [
+   46,
+   0.85,
+   "beat"
+  ],
+  [
+   47,
+   0,
+   "boom"
+  ],
+  [
+   47,
+   0.6,
+   "beat"
+  ],
+  [
+   48,
+   0.0,
+   "whisper"
+  ],
+  [
+   48,
+   0.7,
+   "beat"
+  ],
+  [
+   50,
+   0,
+   "whisper"
+  ],
+  [
+   51,
+   0,
+   "boom"
+  ],
+  [
+   52,
+   0,
+   "swoosh"
+  ],
+  [
+   52,
+   0.5,
+   "riser"
+  ],
+  [
+   53,
+   0,
+   "sting"
+  ],
+  [
+   53,
+   0.05292351140534078,
+   "crunch"
+  ],
+  [
+   53,
+   0.5298154157135998,
+   "crunch"
+  ],
+  [
+   54,
+   0.3392927774701344,
+   "scratch"
+  ],
+  [
+   55,
+   0.12931546077110964,
+   "brush"
+  ],
+  [
+   56,
+   0,
+   "boom"
+  ],
+  [
+   56,
+   0.5,
+   "beat"
+  ],
+  [
+   57,
+   0,
+   "steps"
+  ],
+  [
+   57,
+   0.3356398391212192,
+   "lock"
+  ],
+  [
+   58,
+   0.05104815826895275,
+   "swoosh"
+  ],
+  [
+   58,
+   0.4841776921514269,
+   "riser"
+  ],
+  [
+   59,
+   0,
+   "crunch"
+  ],
+  [
+   59,
+   0.6,
+   "crack"
+  ],
+  [
+   60,
+   0,
+   "sting"
+  ],
+  [
+   60,
+   0.29360877575656,
+   "flutter"
+  ],
+  [
+   60,
+   0.5012282670845717,
+   "boom"
+  ],
+  [
+   61,
+   0,
+   "creak"
+  ],
+  [
+   61,
+   0.30188124632569274,
+   "creak"
+  ],
+  [
+   61,
+   0.5565434026271932,
+   "brush"
+  ],
+  [
+   61,
+   0.6270901398405987,
+   "brush"
+  ],
+  [
+   62,
+   0.0998528012637593,
+   "zap"
+  ],
+  [
+   62,
+   0.35,
+   "boom"
+  ],
+  [
+   63,
+   0,
+   "ding"
+  ],
+  [
+   66,
+   0,
+   "ding"
+  ],
+  [
+   68,
+   0.053931317532908606,
+   "creak"
+  ],
+  [
+   68,
+   0.75,
+   "beat"
+  ],
+  [
+   70,
+   0.3048914350230636,
+   "tick"
+  ],
+  [
+   70,
+   0.7,
+   "scratch"
+  ],
+  [
+   72,
+   0,
+   "boom"
+  ],
+  [
+   73,
+   0.49050532756620757,
+   "creak"
+  ],
+  [
+   74,
+   0,
+   "crunch"
+  ],
+  [
+   75,
+   0.2365862809973779,
+   "crack"
+  ],
+  [
+   76,
+   0,
+   "boom"
+  ],
+  [
+   76,
+   0.32,
+   "beat"
+  ],
+  [
+   76,
+   0.5,
+   "beat"
+  ],
+  [
+   76,
+   0.72,
+   "sting"
+  ]
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "room"
+  },
+  {
+   "line": 1,
+   "set": "room"
+  },
+  {
+   "line": 2,
+   "set": "out"
+  },
+  {
+   "line": 3,
+   "set": "room"
+  },
+  {
+   "line": 4,
+   "set": "room"
+  },
+  {
+   "line": 5,
+   "set": "room"
+  },
+  {
+   "line": 6,
+   "set": "room"
+  },
+  {
+   "line": 7,
+   "set": "room"
+  },
+  {
+   "line": 8,
+   "set": "room"
+  },
+  {
+   "line": 9,
+   "set": "room"
+  },
+  {
+   "line": 10,
+   "set": "room"
+  },
+  {
+   "line": 11,
+   "set": "room"
+  },
+  {
+   "line": 12,
+   "set": "room"
+  },
+  {
+   "line": 13,
+   "set": "room"
+  },
+  {
+   "line": 14,
+   "set": "room"
+  },
+  {
+   "line": 15,
+   "set": "room"
+  },
+  {
+   "line": 16,
+   "set": "room"
+  },
+  {
+   "line": 17,
+   "set": "out"
+  },
+  {
+   "line": 18,
+   "set": "room"
+  },
+  {
+   "line": 19,
+   "set": "room"
+  },
+  {
+   "line": 20,
+   "set": "room"
+  },
+  {
+   "line": 21,
+   "set": "room"
+  },
+  {
+   "line": 22,
+   "set": "room"
+  },
+  {
+   "line": 23,
+   "set": "room"
+  },
+  {
+   "line": 24,
+   "set": "room"
+  },
+  {
+   "line": 25,
+   "set": "out"
+  },
+  {
+   "line": 26,
+   "set": "out"
+  },
+  {
+   "line": 27,
+   "set": "out"
+  },
+  {
+   "line": 28,
+   "set": "room"
+  },
+  {
+   "line": 29,
+   "set": "silent"
+  },
+  {
+   "line": 30,
+   "set": "silent"
+  },
+  {
+   "line": 31,
+   "set": "silent"
+  },
+  {
+   "line": 32,
+   "set": "silent"
+  },
+  {
+   "line": 33,
+   "set": "silent"
+  },
+  {
+   "line": 34,
+   "set": "room"
+  },
+  {
+   "line": 35,
+   "set": "room"
+  },
+  {
+   "line": 36,
+   "set": "room"
+  },
+  {
+   "line": 37,
+   "set": "room"
+  },
+  {
+   "line": 38,
+   "set": "room"
+  },
+  {
+   "line": 39,
+   "set": "room"
+  },
+  {
+   "line": 40,
+   "set": "room"
+  },
+  {
+   "line": 41,
+   "set": "room"
+  },
+  {
+   "line": 42,
+   "set": "room"
+  },
+  {
+   "line": 43,
+   "set": "room"
+  },
+  {
+   "line": 44,
+   "set": "room"
+  },
+  {
+   "line": 45,
+   "set": "room"
+  },
+  {
+   "line": 46,
+   "set": "silent"
+  },
+  {
+   "line": 47,
+   "set": "silent"
+  },
+  {
+   "line": 48,
+   "set": "silent"
+  },
+  {
+   "line": 49,
+   "set": "silent"
+  },
+  {
+   "line": 50,
+   "set": "silent"
+  },
+  {
+   "line": 51,
+   "set": "silent"
+  },
+  {
+   "line": 52,
+   "set": "silent"
+  },
+  {
+   "line": 53,
+   "set": "silent"
+  },
+  {
+   "line": 54,
+   "set": "silent"
+  },
+  {
+   "line": 55,
+   "set": "silent"
+  },
+  {
+   "line": 56,
+   "set": "silent"
+  },
+  {
+   "line": 57,
+   "set": "room"
+  },
+  {
+   "line": 58,
+   "set": "room"
+  },
+  {
+   "line": 59,
+   "set": "room"
+  },
+  {
+   "line": 60,
+   "set": "room"
+  },
+  {
+   "line": 61,
+   "set": "room"
+  },
+  {
+   "line": 62,
+   "set": "silent"
+  },
+  {
+   "line": 63,
+   "set": "room"
+  },
+  {
+   "line": 64,
+   "set": "room"
+  },
+  {
+   "line": 65,
+   "set": "room"
+  },
+  {
+   "line": 66,
+   "set": "room"
+  },
+  {
+   "line": 67,
+   "set": "room"
+  },
+  {
+   "line": 68,
+   "set": "room"
+  },
+  {
+   "line": 69,
+   "set": "room"
+  },
+  {
+   "line": 70,
+   "set": "silent"
+  },
+  {
+   "line": 71,
+   "set": "room"
+  },
+  {
+   "line": 72,
+   "set": "silent"
+  },
+  {
+   "line": 73,
+   "set": "room"
+  },
+  {
+   "line": 74,
+   "set": "room"
+  },
+  {
+   "line": 75,
+   "set": "room"
+  },
+  {
+   "line": 76,
+   "set": "silent"
+  }
+ ]
+}

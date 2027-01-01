@@ -121,8 +121,13 @@ if ep.get('ambience')=='rain':
             t0=T[s_['line']][1]+s_.get('from',0)*(T[s_['line']][2]-T[s_['line']][1]);t1=T[s_['line']][1]+min(1,s_.get('to',1))*(T[s_['line']][2]-T[s_['line']][1]);g[int(t0*sr):int(t1*sr)]=.02 if s_['set']=='silent' else .35
     n_=R.normal(0,1,N);fx+=(hp(n_,2200)*.035+bp(n_,300,1400)*.03)*uf(g,4000)+bp(R.normal(0,1,N),90,320)*.05*(.6+.4*np.sin(2*np.pi*.11*np.arange(N)/sr))
 q_=np.arange(N)/sr
+def gate(): # episode.json "gate": 1 = wind is quieter in 'room' shots and almost gone in 'silent' ones
+    if not ep.get('gate'): return 1
+    g=np.ones(N)
+    for s_ in ep['shots']: g[int(T[s_['line']][1]*sr):int(T[s_['line']][2]*sr)]={'silent':.12,'room':.45}.get(s_['set'],1.2)
+    return uf(g,9600)
 if ep.get('ambience')=='hum': fx+=(np.sin(2*np.pi*100*q_)+.5*np.sin(2*np.pi*200*q_))*.012+lp(R.normal(0,1,N),220)*.10
-if ep.get('ambience')=='wind': w_=.55+.3*np.sin(2*np.pi*.13*q_)+.15*np.sin(2*np.pi*.31*q_+1); fx+=bp(R.normal(0,1,N),180,620)*.09*w_+bp(R.normal(0,1,N),700,1100)*.035*w_**2
+if ep.get('ambience')=='wind': w_=.55+.3*np.sin(2*np.pi*.13*q_)+.15*np.sin(2*np.pi*.31*q_+1); fx+=(bp(R.normal(0,1,N),180,620)*.09*w_+bp(R.normal(0,1,N),700,1100)*.035*w_**2)*gate()
 if ep.get('ambience')=='road': fx+=lp(R.normal(0,1,N),190)*.22*(.8+.2*np.sin(2*np.pi*.3*q_))+bp(R.normal(0,1,N),400,1200)*.02
 if ep.get('ambience')=='drip':
     fx+=lp(R.normal(0,1,N),260)*.07

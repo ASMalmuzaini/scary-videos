@@ -17,7 +17,7 @@ def caption(c,t):
     for i,g in enumerate(caps):
         if T[g[0][3]][0] in NOCAP: continue
         end=g[-1][1]+.35
-        if i+1<len(caps): end=min(end,caps[i+1][0][0]-.03) if caps[i+1][0][3]!=g[0][3] else caps[i+1][0][0]-.03
+        if i+1<len(caps): end=min(end,caps[i+1][0][0]-.045) if caps[i+1][0][3]!=g[0][3] else caps[i+1][0][0]-.045
         if g[0][0]-.04<=t<end:
             c.select_font_face('Archivo Black'); c.set_font_size(56); ws=[re.sub(r'[,.:]','',w[2]).upper() for w in g]; wd=[c.text_extents(x)[4] for x in ws]; X=960-(sum(wd)+20*(len(ws)-1))/2
             c.set_line_join(C.LINE_JOIN_ROUND)
@@ -44,7 +44,7 @@ def sheet(ts,out,n=4,lab=None):
         ims.append(a)
     while len(ims)%n: ims.append(ims[0]*0)
     cv2.imwrite(out,np.vstack([np.hstack(ims[k:k+n]) for k in range(0,len(ims),n)]),[1,88])
-if sys.argv[1]=='still': sheet([float(x) for x in sys.argv[3:]],sys.argv[2])
+if sys.argv[1]=='still': sheet([float(x) for x in sys.argv[3:]],sys.argv[2],6)
 elif sys.argv[1]=='mid':
     ids=sys.argv[3:] or [q[0] for q in T]; Z=[q for q in T if q[0] in ids]; ts=[];lab=[]
     for q in Z: ts+=[q[1]+(q[2]-q[1])*.25,q[1]+(q[2]-q[1])*.75]; lab+=[q[0]+' .25',q[0]+' .75']

@@ -1,5 +1,7 @@
 # Long videos (1920x1080, 7-10 minutes), one a week
 
+L02 (`episodes/L02-nine-foot-suit`) keeps its own sets and people in `tailor.py`, and `build_ep.py` holds the script and the sound cues by word: `build_ep.py` -> `engine/vo.py` -> `build_ep.py post` (longer pauses, cue times) -> `town/audio.py`. Hands that hold things: `pinch` and `fist` in `tailor.py`. Do not reuse its story, sets or monster.
+
 Reference: `episodes/L01-no-fourth-floor` (There Is No Fourth Floor). Look: inked comic horror, the same as episode 01. No music.
 
 1. Setup: `pip install --break-system-packages cairocffi kokoro-onnx soundfile scipy opencv-python-headless`; put `kokoro-v1.0.onnx` and `voices-v1.0.bin` (see GUIDE.md) in `engine/`; copy `long/fonts/*.ttf` to `~/.fonts` and run `fc-cache -f` (Kalam = handwriting, Special Elite = typewriter).
