@@ -74,6 +74,7 @@ def rad(x,y,r,*st,r0=0):
     for s in st: g.add_color_stop_rgba(s[0],*s[1],*( [1] if len(s[1])==3 else []))
     return g
 def ell(c,x,y,rx,ry,col,a=1,rot=0):
+    if abs(rx)<.01 or abs(ry)<.01: return
     c.save(); c.translate(x,y); c.rotate(rot); c.scale(rx,ry); c.new_path(); c.arc(0,0,1,0,2*pi); c.restore(); fill(c,col,a)
 def full(c,col,op=None,a=1):
     c.save(); c.identity_matrix(); c.scale(S.get('k',1),S.get('k',1)); c.rectangle(0,0,W,H)

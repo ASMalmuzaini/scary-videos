@@ -25,6 +25,7 @@ t('FULL STORY ON OUR CHANNEL',1500,58,(1,.80,.30),22); t(TITLE.upper(),1572,50,(
 for y in(Y0-7,Y0+1080-7+7): c.rectangle(0,y,PW,12); fill(c,INK)
 c.set_operator(C.OPERATOR_CLEAR); c.rectangle(0,Y0,PW,1080); c.fill(); sf.write_to_png('/tmp/clip_frame.png')
 f=[];n=len(seg); inp=[]
+seg=[[a,b-.05,i,m] for a,b,i,m in seg] # never show a frame of the next shot
 for i,(a,b,_,m) in enumerate(seg):
     inp+=['-ss',f'{a:.3f}','-t',f'{b-a:.3f}','-i',SRC]; d=b-a
     g='scale=1080:-2,pad=1080:1080:0:(oh-ih)/2:0x05090c' if m=='w' else f"crop={m.split('x')[1]}:1080:{m.split('x')[0]}:0,scale=1080:-2,pad=1080:1080:0:(oh-ih)/2:0x05090c" if 'x' in m else f'crop=1080:1080:{m or 420}:0'; f.append(f'[{i}:v]{g},setsar=1,setpts=PTS-STARTPTS,fps=30[v{i}]'); f.append(f'[{i}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st={d-.05:.3f}:d=0.05[a{i}]')
