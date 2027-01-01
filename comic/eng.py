@@ -124,12 +124,12 @@ def curls(c,L,col=(.13,.08,.09),hi=(.34,.20,.16)):
         brush(c,[(x-r*.6,y+r*.05),(x-r*.3,y-r*.55),(x+r*.35,y-r*.55)],r*.2,hi); brush(c,[(x-r*.25,y+r*.3),(x+r*.1,y-r*.1),(x+r*.5,y+r*.1)],r*.12,INK)
 CURL=[(-225,-130,52),(-205,-215,66),(-140,-290,74),(-50,-335,80),(50,-338,80),(142,-290,74),(206,-212,66),(226,-126,50),(-95,-225,62),(0,-250,66),(98,-222,60),(-160,-170,46),(162,-165,44)]
 def face(c,kind,x,y,s=1,rot=0,look=(0,0),pr=26,blink=0,mouth='flat',brow=0,lit=-1,t=0,mo=0,shade=.62,eyes=1.,void=0,tears=0):
-    c.save(); c.translate(x,y); c.rotate(rot); c.scale(s,s); kid=kind=='kid'; j={'kid':0,'girl':22}.get(kind,70); sk=SKIN if kid else {'girl':(.88,.66,.52),'guard':(.74,.50,.36),'driver':(.80,.58,.43)}.get(kind,(.84,.62,.47))
+    c.save(); c.translate(x,y); c.rotate(rot); c.scale(s,s); kid=kind=='kid'; j={'kid':0,'girl':22,'lass':22}.get(kind,70); sk=SKIN if kid else {'girl':(.88,.66,.52),'lass':(.88,.66,.52),'guard':(.74,.50,.36),'driver':(.80,.58,.43)}.get(kind,(.84,.62,.47))
     if kind=='girl':
         Q=shape(c,[(-262,-60),(-250,-250),(-120,-372),(70,-380),(230,-280),(275,-60),(292,220),(300,520),(210,560),(120,500),(-110,505),(-215,560),(-300,520),(-288,220)],(.17,.09,.08),10)
         with clip(c,Q):
             for k in range(-6,7): brush(c,[(k*44,-300),(k*48,100),(k*46,540)],9,INK if k%2 else (.34,.19,.15),.8)
-    elif not kid and kind!='plain': # back hair
+    elif not kid and kind not in('plain','lass'): # back hair
         poly(c,[(-250,-60),(-262,-250),(-130,-380),(60,-395),(230,-290),(262,-90),(215,60),(-215,60)],INK)
     for k in(-1,1):
         E=shape(c,[(k*215,-10),(k*262,-22),(k*278,40),(k*250,104),(k*205,96)],sk,8); brush(c,[(k*232,10),(k*258,28),(k*238,72)],6,SKD)
@@ -190,7 +190,7 @@ def face(c,kind,x,y,s=1,rot=0,look=(0,0),pr=26,blink=0,mouth='flat',brow=0,lit=-
         Q=shape(c,[(-250,30),(-262,-150),(-205,-300),(-90,-372),(60,-378),(200,-310),(262,-150),(252,30),(214,-60),(190,-122),(110,-104),(40,-120),(-30,-102),(-110,-118),(-190,-106),(-214,-50)],(.17,.09,.08),8)
         with clip(c,Q):
             for k in range(-6,7): brush(c,[(k*16,-370),(k*34,-260),(k*40,-100)],12,(.36,.20,.16) if k%3==0 else INK,.75)
-    elif kind=='plain': pass # no hair: the episode draws its own
+    elif kind in('plain','lass'): pass # no hair: the episode draws its own
     elif kind=='guard':
         for k in(-1,1): poly(c,[(k*238,-60),(k*216,-170),(k*200,-60),(k*214,30)],INK)
         shape(c,[(-262,-120),(-275,-260),(-190,-392),(0,-430),(190,-392),(275,-260),(262,-120),(0,-160)],(.13,.22,.36),11)
