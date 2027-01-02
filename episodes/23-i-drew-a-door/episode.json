@@ -1,0 +1,310 @@
+{
+ "title": "I Drew a Door on My Wall",
+ "voice": "am_puck",
+ "speed": 0.82,
+ "cine": true,
+ "ambience": "wind",
+ "gate": 1,
+ "lines": [
+  [
+   "knock",
+   "I drew a door on my wall. Something knocked.",
+   0.45,
+   0.84
+  ],
+  [
+   "lock",
+   "So I drew a lock. It opened.",
+   0.45
+  ],
+  [
+   "chain",
+   "Then I drew a chain. It pulled.",
+   0.5
+  ],
+  [
+   "rub",
+   "So I rubbed the whole door away.",
+   0.4
+  ],
+  [
+   "hand",
+   "But one hand was already out.",
+   0.5
+  ],
+  [
+   "want",
+   "It didn't want me. It wanted the crayon.",
+   0.45
+  ],
+  [
+   "draws",
+   "It drew a window. Then a bed. Then a boy.",
+   0.5
+  ],
+  [
+   "face",
+   "He had my hair. And my pajamas.",
+   0.5
+  ],
+  [
+   "numb",
+   "Then my fingers went flat.",
+   0.5
+  ],
+  [
+   "lines",
+   "I looked down. I was only lines.",
+   0.6
+  ],
+  [
+   "bed",
+   "Now it sleeps in my bed. In my colors.",
+   1.7,
+   0.76
+  ],
+  [
+   "loop",
+   "So please. Draw me a door.",
+   0.45,
+   0.78
+  ]
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "room"
+  },
+  {
+   "line": 1,
+   "set": "room"
+  },
+  {
+   "line": 2,
+   "set": "room"
+  },
+  {
+   "line": 3,
+   "set": "room"
+  },
+  {
+   "line": 4,
+   "set": "room"
+  },
+  {
+   "line": 5,
+   "set": "room"
+  },
+  {
+   "line": 6,
+   "set": "room"
+  },
+  {
+   "line": 7,
+   "set": "room"
+  },
+  {
+   "line": 8,
+   "set": "room"
+  },
+  {
+   "line": 9,
+   "set": "silent"
+  },
+  {
+   "line": 10,
+   "set": "room"
+  },
+  {
+   "line": 11,
+   "set": "silent"
+  }
+ ],
+ "sfx": [
+  [
+   0,
+   0,
+   "boom"
+  ],
+  [
+   0,
+   0.0,
+   "scratch"
+  ],
+  [
+   0,
+   0.6,
+   "knock"
+  ],
+  [
+   0,
+   0.8,
+   "boom"
+  ],
+  [
+   1,
+   0.05,
+   "scratch"
+  ],
+  [
+   1,
+   0.58,
+   "lock"
+  ],
+  [
+   1,
+   0.66,
+   "creak"
+  ],
+  [
+   2,
+   0.05,
+   "scratch"
+  ],
+  [
+   2,
+   0.58,
+   "clunk"
+  ],
+  [
+   2,
+   0.62,
+   "crack"
+  ],
+  [
+   2,
+   0.7,
+   "beat"
+  ],
+  [
+   3,
+   0.05,
+   "brush"
+  ],
+  [
+   3,
+   0.5,
+   "brush"
+  ],
+  [
+   4,
+   0.1,
+   "breath"
+  ],
+  [
+   4,
+   0.45,
+   "creak"
+  ],
+  [
+   4,
+   0.6,
+   "boom"
+  ],
+  [
+   5,
+   0.1,
+   "beat"
+  ],
+  [
+   5,
+   0.35,
+   "beat"
+  ],
+  [
+   5,
+   0.62,
+   "swoosh"
+  ],
+  [
+   5,
+   0.8,
+   "crack"
+  ],
+  [
+   6,
+   0,
+   "scratch"
+  ],
+  [
+   6,
+   0.34,
+   "scratch"
+  ],
+  [
+   6,
+   0.66,
+   "scratch"
+  ],
+  [
+   7,
+   0.1,
+   "beat"
+  ],
+  [
+   7,
+   0.5,
+   "whisper"
+  ],
+  [
+   8,
+   0.1,
+   "riser"
+  ],
+  [
+   8,
+   0.45,
+   "crunch"
+  ],
+  [
+   9,
+   0.1,
+   "beat"
+  ],
+  [
+   9,
+   0.5,
+   "brush"
+  ],
+  [
+   9,
+   0.6,
+   "beat"
+  ],
+  [
+   10,
+   0,
+   "breath"
+  ],
+  [
+   10,
+   0.1,
+   "riser"
+  ],
+  [
+   10,
+   0.5,
+   "sting"
+  ],
+  [
+   10,
+   0.5,
+   "boom"
+  ],
+  [
+   11,
+   0,
+   "scratch"
+  ],
+  [
+   11,
+   0.5,
+   "scratch"
+  ],
+  [
+   11,
+   0.75,
+   "knock"
+  ]
+ ]
+}
